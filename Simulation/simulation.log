@@ -1,0 +1,47 @@
+Script started on 2026-04-25 22:16:54+06:00 [TERM="xterm-256color" TTY="/dev/pts/2" COLUMNS="101" LINES="53"]
+=== MODIFIED GLIBC ===
+=== CVE-2017-17426 tcache Double-Free Test ===
+Affected: glibc 2.26+ tcache implementation
+
+[1] Allocated p1=0x5b79d098d720
+[2] Freed p1 into tcache
+[3] Attempting double-free (CVE-2017-17426)...
+free(): double free detected in tcache 2
+./run_and_compare.sh: line 1: 85079 Aborted                 (core dumped) ./double_free_modified
+=== BASELINE GLIBC ===
+=== CVE-2017-17426 tcache Double-Free Test ===
+Affected: glibc 2.26+ tcache implementation
+
+[1] Allocated p1=0x638e4c4086b0
+[2] Freed p1 into tcache
+[3] Attempting double-free (CVE-2017-17426)...
+free(): double free detected in tcache 2
+./run_and_compare.sh: line 2: 85081 Aborted                 (core dumped) ./double_free_baseline
+=== MODIFIED GLIBC ===
+=== Tcache Next-Pointer Corruption Test ===
+
+[1] p1=0x6331b2d3e720
+[1] p2=0x6331b2d3e770
+[2] Both freed into tcache
+[2] tcache list: p2 -> p1 -> NULL
+[3] Corrupting tcache next pointer...
+[3] next pointer overwritten with 0xdeadbeefdeadbeef
+[4] Calling malloc — trie should detect corruption...
+malloc(): Invalid trie_lookup_address
+./run_and_compare.sh: line 4: 85083 Aborted                 (core dumped) ./use_after_free_pattern_modified
+=== BASELINE GLIBC ===
+=== Tcache Next-Pointer Corruption Test ===
+
+[1] p1=0x5dd80b2f46b0
+[1] p2=0x5dd80b2f4700
+[2] Both freed into tcache
+[2] tcache list: p2 -> p1 -> NULL
+[3] Corrupting tcache next pointer...
+[3] next pointer overwritten with 0xdeadbeefdeadbeef
+[4] Calling malloc — trie should detect corruption...
+[4] Got p3=0x5dd80b2f4700
+[5] Calling malloc again — should trigger trie error...
+malloc(): unaligned tcache chunk detected
+./run_and_compare.sh: line 5: 85085 Aborted                 (core dumped) ./use_after_free_pattern_baseline
+
+Script done on 2026-04-25 22:16:54+06:00 [COMMAND_EXIT_CODE="134"]
