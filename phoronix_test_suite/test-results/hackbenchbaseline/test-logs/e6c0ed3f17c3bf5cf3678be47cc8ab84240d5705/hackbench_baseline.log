@@ -1,0 +1,21 @@
+#####
+hackbench_baseline - Run 1
+2026-05-02 16:01:44
+#####
+Running with 32*40 (== 1280) tasks.
+Creating fdpair (error: Too many open files)
+
+#####
+hackbench_baseline - Run 2
+2026-05-02 16:01:48
+#####
+Running with 32*40 (== 1280) tasks.
+Creating fdpair (error: Too many open files)
+
+#####
+hackbench_baseline - Run 3
+2026-05-02 16:01:50
+#####
+Running with 32*40 (== 1280) tasks.
+Creating fdpair (error: Too many open files)
+

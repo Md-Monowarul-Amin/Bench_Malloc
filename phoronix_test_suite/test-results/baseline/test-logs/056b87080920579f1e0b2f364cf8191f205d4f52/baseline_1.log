@@ -1,0 +1,495 @@
+#####
+baseline_1 - Run 1
+2026-05-02 07:16:43
+#####
+
+7-Zip (z) 26.01 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-04-27
+ 64-bit locale=en_US.utf8 Threads:4 OPEN_MAX:4096
+
+Compiler:  ver:12.3.0 GCC 12.3.0 : SSE2
+Linux : 6.8.0-107-generic : #107~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Wed Mar 18 23:40:43 UTC  : x86_64 : KVMKVMKVM : [FB]z
+PageSize:4KB HPS:2MB THPS:2MB THP:madvise hwcap:2 hwcap2:2
+Intel(R) Core(TM) i5-10300H CPU @ 2.50GHz
+(A0652)  (LP)
+
+1T CPU Freq (MHz):  4155  4177  4224  4231  4196  4155  4122
+2T CPU Freq (MHz): 191% 3840   199% 4111  
+4T CPU Freq (MHz): 393% 3943   384% 3765  
+
+RAM size:    7845 MB (LP),  # CPU hardware threads:   4
+RAM usage:    889 MB (LP),  # Benchmark threads:      4
+
+                       Compressing  |                  Decompressing
+Dict     Speed Usage    R/U Rating  |      Speed Usage    R/U Rating
+         KiB/s     %   MIPS   MIPS  |      KiB/s     %   MIPS   MIPS
+
+22:      22002   359   5966  21404  |     144912   338   3658  12363
+23:      20433   344   6052  20819  |     146361   341   3717  12664
+24:      15591   273   6130  16765  |     147539   342   3780  12948
+25:      15526   340   5217  17727  |     147918   358   3673  13165
+----------------------------------  | ------------------------------
+Avr:     18388   329   5841  19179  |     146682   345   3707  12785
+Tot:             337   4774  15982
+
+#####
+baseline_1 - Run 2
+2026-05-02 07:17:27
+#####
+
+7-Zip (z) 26.01 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-04-27
+ 64-bit locale=en_US.utf8 Threads:4 OPEN_MAX:4096
+
+Compiler:  ver:12.3.0 GCC 12.3.0 : SSE2
+Linux : 6.8.0-107-generic : #107~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Wed Mar 18 23:40:43 UTC  : x86_64 : KVMKVMKVM : [FB]z
+PageSize:4KB HPS:2MB THPS:2MB THP:madvise hwcap:2 hwcap2:2
+Intel(R) Core(TM) i5-10300H CPU @ 2.50GHz
+(A0652)  (LP)
+
+1T CPU Freq (MHz):  3613  3885  4000  4074  4123  4129  4093
+2T CPU Freq (MHz): 176% 3540   192% 3810  
+4T CPU Freq (MHz): 327% 3193   389% 3846  
+
+RAM size:    7845 MB (LP),  # CPU hardware threads:   4
+RAM usage:    889 MB (LP),  # Benchmark threads:      4
+
+                       Compressing  |                  Decompressing
+Dict     Speed Usage    R/U Rating  |      Speed Usage    R/U Rating
+         KiB/s     %   MIPS   MIPS  |      KiB/s     %   MIPS   MIPS
+
+22:      18995   328   5634  18479  |     131719   310   3626  11237
+23:      10921   215   5177  11127  |     106288   251   3671   9197
+24:      14842   284   5623  15959  |      96916   253   3367   8505
+25:      12904   284   5185  14734  |     109933   298   3285   9784
+----------------------------------  | ------------------------------
+Avr:     14415   278   5405  15075  |     111214   278   3488   9681
+Tot:             278   4446  12378
+
+#####
+baseline_1 - Run 3
+2026-05-02 07:18:08
+#####
+
+7-Zip (z) 26.01 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-04-27
+ 64-bit locale=en_US.utf8 Threads:4 OPEN_MAX:4096
+
+Compiler:  ver:12.3.0 GCC 12.3.0 : SSE2
+Linux : 6.8.0-107-generic : #107~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Wed Mar 18 23:40:43 UTC  : x86_64 : KVMKVMKVM : [FB]z
+PageSize:4KB HPS:2MB THPS:2MB THP:madvise hwcap:2 hwcap2:2
+Intel(R) Core(TM) i5-10300H CPU @ 2.50GHz
+(A0652)  (LP)
+
+1T CPU Freq (MHz):  4033  3976  4006  4015  4085  4035  4035
+2T CPU Freq (MHz): 197% 4034   195% 3811  
+4T CPU Freq (MHz): 386% 3565   298% 2977  
+
+RAM size:    7845 MB (LP),  # CPU hardware threads:   4
+RAM usage:    889 MB (LP),  # Benchmark threads:      4
+
+                       Compressing  |                  Decompressing
+Dict     Speed Usage    R/U Rating  |      Speed Usage    R/U Rating
+         KiB/s     %   MIPS   MIPS  |      KiB/s     %   MIPS   MIPS
+
+22:      18220   318   5582  17725  |     110663   280   3373   9441
+23:      12152   240   5161  12382  |     105952   270   3402   9168
+24:      19108   358   5742  20545  |     134090   348   3382  11767
+25:      16210   311   5950  18509  |     123769   327   3368  11015
+----------------------------------  | ------------------------------
+Avr:     16423   307   5609  17290  |     118619   306   3381  10348
+Tot:             306   4495  13819
+
+#####
+baseline_1 - Run 4
+2026-05-02 07:18:46
+#####
+
+7-Zip (z) 26.01 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-04-27
+ 64-bit locale=en_US.utf8 Threads:4 OPEN_MAX:4096
+
+Compiler:  ver:12.3.0 GCC 12.3.0 : SSE2
+Linux : 6.8.0-107-generic : #107~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Wed Mar 18 23:40:43 UTC  : x86_64 : KVMKVMKVM : [FB]z
+PageSize:4KB HPS:2MB THPS:2MB THP:madvise hwcap:2 hwcap2:2
+Intel(R) Core(TM) i5-10300H CPU @ 2.50GHz
+(A0652)  (LP)
+
+1T CPU Freq (MHz):  4147  4210  4167  4094  4047  4034  4042
+2T CPU Freq (MHz): 192% 3849   199% 3887  
+4T CPU Freq (MHz): 382% 3622   342% 3169  
+
+RAM size:    7845 MB (LP),  # CPU hardware threads:   4
+RAM usage:    889 MB (LP),  # Benchmark threads:      4
+
+                       Compressing  |                  Decompressing
+Dict     Speed Usage    R/U Rating  |      Speed Usage    R/U Rating
+         KiB/s     %   MIPS   MIPS  |      KiB/s     %   MIPS   MIPS
+
+22:      15369   273   5469  14951  |     136819   331   3523  11672
+23:      18758   343   5571  19112  |     134754   336   3467  11660
+24:      14805   283   5623  15919  |     128946   327   3457  11316
+25:      18008   354   5812  20561  |     133275   345   3438  11861
+----------------------------------  | ------------------------------
+Avr:     16735   313   5619  17636  |     133448   335   3471  11627
+Tot:             324   4545  14632
+
+#####
+baseline_1 - Run 5
+2026-05-02 07:19:23
+#####
+
+7-Zip (z) 26.01 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-04-27
+ 64-bit locale=en_US.utf8 Threads:4 OPEN_MAX:4096
+
+Compiler:  ver:12.3.0 GCC 12.3.0 : SSE2
+Linux : 6.8.0-107-generic : #107~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Wed Mar 18 23:40:43 UTC  : x86_64 : KVMKVMKVM : [FB]z
+PageSize:4KB HPS:2MB THPS:2MB THP:madvise hwcap:2 hwcap2:2
+Intel(R) Core(TM) i5-10300H CPU @ 2.50GHz
+(A0652)  (LP)
+
+1T CPU Freq (MHz):  4042  4049  4037  4032  3977  4061  3979
+2T CPU Freq (MHz): 198% 3980   193% 3699  
+4T CPU Freq (MHz): 244% 2332   393% 3643  
+
+RAM size:    7845 MB (LP),  # CPU hardware threads:   4
+RAM usage:    889 MB (LP),  # Benchmark threads:      4
+
+                       Compressing  |                  Decompressing
+Dict     Speed Usage    R/U Rating  |      Speed Usage    R/U Rating
+         KiB/s     %   MIPS   MIPS  |      KiB/s     %   MIPS   MIPS
+
+22:      20179   352   5569  19631  |     143381   348   3511  12232
+23:      20504   356   5862  20892  |     142387   360   3426  12321
+24:      16165   319   5442  17381  |     131108   340   3382  11506
+25:      17490   360   5545  19970  |     129774   342   3380  11550
+----------------------------------  | ------------------------------
+Avr:     18584   347   5604  19468  |     136662   348   3425  11902
+Tot:             347   4514  15685
+
+#####
+baseline_1 - Run 6
+2026-05-02 07:20:06
+#####
+
+7-Zip (z) 26.01 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-04-27
+ 64-bit locale=en_US.utf8 Threads:4 OPEN_MAX:4096
+
+Compiler:  ver:12.3.0 GCC 12.3.0 : SSE2
+Linux : 6.8.0-107-generic : #107~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Wed Mar 18 23:40:43 UTC  : x86_64 : KVMKVMKVM : [FB]z
+PageSize:4KB HPS:2MB THPS:2MB THP:madvise hwcap:2 hwcap2:2
+Intel(R) Core(TM) i5-10300H CPU @ 2.50GHz
+(A0652)  (LP)
+
+1T CPU Freq (MHz):  3928  3925  3945  3977  3888  4170  4139
+2T CPU Freq (MHz): 199% 3837   195% 3913  
+4T CPU Freq (MHz): 329% 3306   375% 3767  
+
+RAM size:    7845 MB (LP),  # CPU hardware threads:   4
+RAM usage:    889 MB (LP),  # Benchmark threads:      4
+
+                       Compressing  |                  Decompressing
+Dict     Speed Usage    R/U Rating  |      Speed Usage    R/U Rating
+         KiB/s     %   MIPS   MIPS  |      KiB/s     %   MIPS   MIPS
+
+22:      18398   327   5469  17898  |     144111   342   3592  12295
+23:      15697   328   4876  15994  |     129267   325   3439  11185
+24:      11526   231   5367  12393  |     110289   285   3400   9679
+25:      13614   280   5549  15545  |      84855   235   3213   7552
+----------------------------------  | ------------------------------
+Avr:     14809   292   5315  15457  |     117131   297   3411  10178
+Tot:             294   4363  12818
+
+#####
+baseline_1 - Run 7
+2026-05-02 07:20:49
+#####
+
+7-Zip (z) 26.01 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-04-27
+ 64-bit locale=en_US.utf8 Threads:4 OPEN_MAX:4096
+
+Compiler:  ver:12.3.0 GCC 12.3.0 : SSE2
+Linux : 6.8.0-107-generic : #107~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Wed Mar 18 23:40:43 UTC  : x86_64 : KVMKVMKVM : [FB]z
+PageSize:4KB HPS:2MB THPS:2MB THP:madvise hwcap:2 hwcap2:2
+Intel(R) Core(TM) i5-10300H CPU @ 2.50GHz
+(A0652)  (LP)
+
+1T CPU Freq (MHz):  2808  3543  3266  3646  3568  3577  3551
+2T CPU Freq (MHz): 169% 3041   190% 3480  
+4T CPU Freq (MHz): 265% 2422   287% 2569  
+
+RAM size:    7845 MB (LP),  # CPU hardware threads:   4
+RAM usage:    889 MB (LP),  # Benchmark threads:      4
+
+                       Compressing  |                  Decompressing
+Dict     Speed Usage    R/U Rating  |      Speed Usage    R/U Rating
+         KiB/s     %   MIPS   MIPS  |      KiB/s     %   MIPS   MIPS
+
+22:      14694   269   5313  14295  |     103546   269   3289   8834
+23:      11545   219   5375  11763  |     133015   337   3417  11510
+24:      13301   275   5194  14302  |     119454   306   3426  10483
+25:      13065   281   5310  14918  |     124702   330   3359  11098
+----------------------------------  | ------------------------------
+Avr:     13151   261   5298  13820  |     120179   310   3372  10481
+Tot:             286   4335  12150
+
+#####
+baseline_1 - Run 8
+2026-05-02 07:21:27
+#####
+
+7-Zip (z) 26.01 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-04-27
+ 64-bit locale=en_US.utf8 Threads:4 OPEN_MAX:4096
+
+Compiler:  ver:12.3.0 GCC 12.3.0 : SSE2
+Linux : 6.8.0-107-generic : #107~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Wed Mar 18 23:40:43 UTC  : x86_64 : KVMKVMKVM : [FB]z
+PageSize:4KB HPS:2MB THPS:2MB THP:madvise hwcap:2 hwcap2:2
+Intel(R) Core(TM) i5-10300H CPU @ 2.50GHz
+(A0652)  (LP)
+
+1T CPU Freq (MHz):  4194  4134  4125  4113  3974  3953  3911
+2T CPU Freq (MHz): 195% 3834   196% 3859  
+4T CPU Freq (MHz): 349% 3277   359% 3392  
+
+RAM size:    7845 MB (LP),  # CPU hardware threads:   4
+RAM usage:    889 MB (LP),  # Benchmark threads:      4
+
+                       Compressing  |                  Decompressing
+Dict     Speed Usage    R/U Rating  |      Speed Usage    R/U Rating
+         KiB/s     %   MIPS   MIPS  |      KiB/s     %   MIPS   MIPS
+
+22:      20360   339   5837  19807  |     140371   336   3566  11975
+23:      16232   300   5516  16539  |     131786   330   3457  11403
+24:      18263   348   5641  19637  |     124531   327   3339  10929
+25:      16538   346   5453  18883  |     141659   367   3436  12608
+----------------------------------  | ------------------------------
+Avr:     17848   333   5612  18717  |     134587   340   3449  11729
+Tot:             337   4530  15223
+
+#####
+baseline_1 - Run 9
+2026-05-02 07:22:03
+#####
+
+7-Zip (z) 26.01 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-04-27
+ 64-bit locale=en_US.utf8 Threads:4 OPEN_MAX:4096
+
+Compiler:  ver:12.3.0 GCC 12.3.0 : SSE2
+Linux : 6.8.0-107-generic : #107~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Wed Mar 18 23:40:43 UTC  : x86_64 : KVMKVMKVM : [FB]z
+PageSize:4KB HPS:2MB THPS:2MB THP:madvise hwcap:2 hwcap2:2
+Intel(R) Core(TM) i5-10300H CPU @ 2.50GHz
+(A0652)  (LP)
+
+1T CPU Freq (MHz):  2483  3480  4066  3913  4053  4111  4107
+2T CPU Freq (MHz): 192% 3935   198% 4016  
+4T CPU Freq (MHz): 357% 3690   364% 3749  
+
+RAM size:    7845 MB (LP),  # CPU hardware threads:   4
+RAM usage:    889 MB (LP),  # Benchmark threads:      4
+
+                       Compressing  |                  Decompressing
+Dict     Speed Usage    R/U Rating  |      Speed Usage    R/U Rating
+         KiB/s     %   MIPS   MIPS  |      KiB/s     %   MIPS   MIPS
+
+22:      19704   332   5781  19169  |     145946   347   3592  12451
+23:      16882   340   5052  17201  |     140303   357   3405  12140
+24:      15778   335   5067  16965  |     135648   355   3355  11904
+25:      16107   327   5616  18391  |     129761   340   3396  11549
+----------------------------------  | ------------------------------
+Avr:     17118   334   5379  17931  |     137914   350   3437  12011
+Tot:             342   4408  14971
+
+#####
+baseline_1 - Run 10
+2026-05-02 07:22:41
+#####
+
+7-Zip (z) 26.01 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-04-27
+ 64-bit locale=en_US.utf8 Threads:4 OPEN_MAX:4096
+
+Compiler:  ver:12.3.0 GCC 12.3.0 : SSE2
+Linux : 6.8.0-107-generic : #107~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Wed Mar 18 23:40:43 UTC  : x86_64 : KVMKVMKVM : [FB]z
+PageSize:4KB HPS:2MB THPS:2MB THP:madvise hwcap:2 hwcap2:2
+Intel(R) Core(TM) i5-10300H CPU @ 2.50GHz
+(A0652)  (LP)
+
+1T CPU Freq (MHz):  4060  4191  4148  4078  4038  4002  4028
+2T CPU Freq (MHz): 196% 3939   197% 3838  
+4T CPU Freq (MHz): 355% 3362   349% 3267  
+
+RAM size:    7845 MB (LP),  # CPU hardware threads:   4
+RAM usage:    889 MB (LP),  # Benchmark threads:      4
+
+                       Compressing  |                  Decompressing
+Dict     Speed Usage    R/U Rating  |      Speed Usage    R/U Rating
+         KiB/s     %   MIPS   MIPS  |      KiB/s     %   MIPS   MIPS
+
+22:      19049   322   5754  18532  |     131508   310   3615  11219
+23:      19737   361   5571  20110  |     142015   359   3420  12288
+24:      16856   335   5408  18125  |     135402   354   3353  11883
+25:      17170   343   5714  19604  |     127428   335   3386  11341
+----------------------------------  | ------------------------------
+Avr:     18203   340   5612  19093  |     134088   340   3444  11683
+Tot:             340   4528  15388
+
+#####
+baseline_1 - Run 11
+2026-05-02 07:23:18
+#####
+
+7-Zip (z) 26.01 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-04-27
+ 64-bit locale=en_US.utf8 Threads:4 OPEN_MAX:4096
+
+Compiler:  ver:12.3.0 GCC 12.3.0 : SSE2
+Linux : 6.8.0-107-generic : #107~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Wed Mar 18 23:40:43 UTC  : x86_64 : KVMKVMKVM : [FB]z
+PageSize:4KB HPS:2MB THPS:2MB THP:madvise hwcap:2 hwcap2:2
+Intel(R) Core(TM) i5-10300H CPU @ 2.50GHz
+(A0652)  (LP)
+
+1T CPU Freq (MHz):  3973  4109  4148  4132  4126  4108  4081
+2T CPU Freq (MHz): 188% 3851   198% 3971  
+4T CPU Freq (MHz): 358% 3365   377% 3561  
+
+RAM size:    7845 MB (LP),  # CPU hardware threads:   4
+RAM usage:    889 MB (LP),  # Benchmark threads:      4
+
+                       Compressing  |                  Decompressing
+Dict     Speed Usage    R/U Rating  |      Speed Usage    R/U Rating
+         KiB/s     %   MIPS   MIPS  |      KiB/s     %   MIPS   MIPS
+
+22:      18788   326   5608  18278  |     143712   348   3520  12261
+23:      17858   333   5462  18195  |     141394   348   3512  12235
+24:      17352   339   5509  18657  |     131771   341   3389  11564
+25:      16511   336   5608  18852  |     122881   326   3357  10936
+----------------------------------  | ------------------------------
+Avr:     17627   333   5547  18495  |     134940   341   3444  11749
+Tot:             337   4495  15122
+
+#####
+baseline_1 - Run 12
+2026-05-02 07:23:54
+#####
+
+7-Zip (z) 26.01 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-04-27
+ 64-bit locale=en_US.utf8 Threads:4 OPEN_MAX:4096
+
+Compiler:  ver:12.3.0 GCC 12.3.0 : SSE2
+Linux : 6.8.0-107-generic : #107~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Wed Mar 18 23:40:43 UTC  : x86_64 : KVMKVMKVM : [FB]z
+PageSize:4KB HPS:2MB THPS:2MB THP:madvise hwcap:2 hwcap2:2
+Intel(R) Core(TM) i5-10300H CPU @ 2.50GHz
+(A0652)  (LP)
+
+1T CPU Freq (MHz):  4080  4186  4126  3822  4034  4013  3926
+2T CPU Freq (MHz): 182% 3392   193% 3725  
+4T CPU Freq (MHz): 347% 3287   357% 3336  
+
+RAM size:    7845 MB (LP),  # CPU hardware threads:   4
+RAM usage:    889 MB (LP),  # Benchmark threads:      4
+
+                       Compressing  |                  Decompressing
+Dict     Speed Usage    R/U Rating  |      Speed Usage    R/U Rating
+         KiB/s     %   MIPS   MIPS  |      KiB/s     %   MIPS   MIPS
+
+22:      19566   339   5621  19034  |     141336   340   3543  12058
+23:      19971   353   5762  20348  |     141205   360   3398  12218
+24:      18476   353   5623  19866  |     136154   353   3382  11949
+25:      17360   349   5680  19822  |     133727   350   3400  11902
+----------------------------------  | ------------------------------
+Avr:     18843   349   5671  19768  |     138105   351   3431  12032
+Tot:             350   4551  15900
+
+#####
+baseline_1 - Run 13
+2026-05-02 07:24:32
+#####
+
+7-Zip (z) 26.01 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-04-27
+ 64-bit locale=en_US.utf8 Threads:4 OPEN_MAX:4096
+
+Compiler:  ver:12.3.0 GCC 12.3.0 : SSE2
+Linux : 6.8.0-107-generic : #107~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Wed Mar 18 23:40:43 UTC  : x86_64 : KVMKVMKVM : [FB]z
+PageSize:4KB HPS:2MB THPS:2MB THP:madvise hwcap:2 hwcap2:2
+Intel(R) Core(TM) i5-10300H CPU @ 2.50GHz
+(A0652)  (LP)
+
+1T CPU Freq (MHz):  4219  4207  4161  3944  4033  3984  3986
+2T CPU Freq (MHz): 190% 3746   198% 3967  
+4T CPU Freq (MHz): 358% 3397   354% 3308  
+
+RAM size:    7845 MB (LP),  # CPU hardware threads:   4
+RAM usage:    889 MB (LP),  # Benchmark threads:      4
+
+                       Compressing  |                  Decompressing
+Dict     Speed Usage    R/U Rating  |      Speed Usage    R/U Rating
+         KiB/s     %   MIPS   MIPS  |      KiB/s     %   MIPS   MIPS
+
+22:      19852   339   5700  19312  |     143225   345   3540  12219
+23:      19042   344   5646  19402  |     132938   325   3544  11503
+24:      18286   349   5641  19662  |     127767   330   3400  11213
+25:      14926   312   5464  17043  |     123625   329   3339  11003
+----------------------------------  | ------------------------------
+Avr:     18026   336   5613  18855  |     131889   332   3456  11484
+Tot:             334   4534  15169
+
+#####
+baseline_1 - Run 14
+2026-05-02 07:25:10
+#####
+
+7-Zip (z) 26.01 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-04-27
+ 64-bit locale=en_US.utf8 Threads:4 OPEN_MAX:4096
+
+Compiler:  ver:12.3.0 GCC 12.3.0 : SSE2
+Linux : 6.8.0-107-generic : #107~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Wed Mar 18 23:40:43 UTC  : x86_64 : KVMKVMKVM : [FB]z
+PageSize:4KB HPS:2MB THPS:2MB THP:madvise hwcap:2 hwcap2:2
+Intel(R) Core(TM) i5-10300H CPU @ 2.50GHz
+(A0652)  (LP)
+
+1T CPU Freq (MHz):  3867  3696  3785  4175  3857  4030  3919
+2T CPU Freq (MHz): 192% 3926   196% 3888  
+4T CPU Freq (MHz): 366% 3345   370% 3472  
+
+RAM size:    7845 MB (LP),  # CPU hardware threads:   4
+RAM usage:    889 MB (LP),  # Benchmark threads:      4
+
+                       Compressing  |                  Decompressing
+Dict     Speed Usage    R/U Rating  |      Speed Usage    R/U Rating
+         KiB/s     %   MIPS   MIPS  |      KiB/s     %   MIPS   MIPS
+
+22:      20673   347   5795  20112  |     143354   343   3566  12230
+23:      19658   348   5762  20030  |     143210   361   3431  12392
+24:      14223   281   5433  15293  |     129684   339   3359  11381
+25:      15015   303   5658  17144  |     125092   332   3351  11133
+----------------------------------  | ------------------------------
+Avr:     17392   320   5662  18145  |     135335   344   3426  11784
+Tot:             332   4544  14964
+
+#####
+baseline_1 - Run 15
+2026-05-02 07:25:45
+#####
+
+7-Zip (z) 26.01 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-04-27
+ 64-bit locale=en_US.utf8 Threads:4 OPEN_MAX:4096
+
+Compiler:  ver:12.3.0 GCC 12.3.0 : SSE2
+Linux : 6.8.0-107-generic : #107~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Wed Mar 18 23:40:43 UTC  : x86_64 : KVMKVMKVM : [FB]z
+PageSize:4KB HPS:2MB THPS:2MB THP:madvise hwcap:2 hwcap2:2
+Intel(R) Core(TM) i5-10300H CPU @ 2.50GHz
+(A0652)  (LP)
+
+1T CPU Freq (MHz):  1589  3506  4108  3904  4073  4011  4041
+2T CPU Freq (MHz): 195% 3996   198% 3946  
+4T CPU Freq (MHz): 353% 3314   366% 3442  
+
+RAM size:    7845 MB (LP),  # CPU hardware threads:   4
+RAM usage:    889 MB (LP),  # Benchmark threads:      4
+
+                       Compressing  |                  Decompressing
+Dict     Speed Usage    R/U Rating  |      Speed Usage    R/U Rating
+         KiB/s     %   MIPS   MIPS  |      KiB/s     %   MIPS   MIPS
+
+22:      16920   294   5608  16460  |     142839   347   3516  12186
+23:      18107   330   5589  18450  |     131750   327   3483  11400
+24:      13822   272   5458  14861  |     134526   355   3327  11806
+25:      17530   345   5794  20016  |     133430   351   3380  11875
+----------------------------------  | ------------------------------
+Avr:     16595   310   5612  17447  |     135636   345   3426  11817
+Tot:             328   4519  14632
+

@@ -1,0 +1,236 @@
+<?xml version="1.0"?>
+<!--Phoronix Test Suite v10.8.4-->
+<PhoronixTestSuite>
+  <Generated>
+    <Title>hackbench_modified_RSS</Title>
+    <LastModified>2026-05-05 21:53:55</LastModified>
+    <TestClient>Phoronix Test Suite v10.8.4</TestClient>
+    <Description>hackbench_modified_RSS</Description>
+  </Generated>
+  <System>
+    <Identifier>hackbench_modified_RSS</Identifier>
+    <Hardware>Processor: 4 x Intel Core i5-10300H (4 Cores), Motherboard: QEMU Standard PC (Q35 + ICH9 2009) (1.16.3-debian-1.16.3-2 BIOS), Chipset: Intel 82G33/G31/P35/P31 + ICH9, Memory: 8GB, Disk: 58GB, Graphics: llvmpipe, Audio: QEMU Generic, Network: Red Hat Virtio device</Hardware>
+    <Software>OS: Ubuntu 22.04, Kernel: 6.8.0-110-generic (x86_64), Desktop: GNOME Shell 42.9, Display Server: X Server 1.21.1.4, OpenGL: 4.5 Mesa 23.2.1-1ubuntu3.1~22.04.2 (LLVM 15.0.7 256 bits), Vulkan: 1.3.255, Compiler: GCC 12.3.0, File-System: ext4, Screen Resolution: 1920x1080, System Layer: KVM</Software>
+    <User>saraj</User>
+    <TimeStamp>2026-05-05 20:12:34</TimeStamp>
+    <TestClientVersion>10.8.4</TestClientVersion>
+    <Notes></Notes>
+    <JSON>{"compiler-configuration":"--build=x86_64-linux-gnu --disable-vtable-verify --disable-werror --enable-cet --enable-checking=release --enable-clocale=gnu --enable-default-pie --enable-gnu-unique-object --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2 --enable-libphobos-checking=release --enable-libstdcxx-debug --enable-libstdcxx-time=yes --enable-multiarch --enable-multilib --enable-nls --enable-objc-gc=auto --enable-offload-defaulted --enable-offload-targets=nvptx-none=\/build\/gcc-12-YswQCa\/gcc-12-12.3.0\/debian\/tmp-nvptx\/usr,amdgcn-amdhsa=\/build\/gcc-12-YswQCa\/gcc-12-12.3.0\/debian\/tmp-gcn\/usr --enable-plugin --enable-shared --enable-threads=posix --host=x86_64-linux-gnu --program-prefix=x86_64-linux-gnu- --target=x86_64-linux-gnu --with-abi=m64 --with-arch-32=i686 --with-default-libstdcxx-abi=new --with-gcc-major-version-only --with-multilib-list=m32,m64,mx32 --with-target-system-zlib=auto --with-tune=generic --without-cuda-driver -v","cpu-microcode":"0x100","kernel-extra-details":"Transparent Huge Pages: madvise","security":"gather_data_sampling: Unknown: Dependent on hypervisor status + indirect_target_selection: Mitigation of Aligned branch\/return thunks + itlb_multihit: Not affected + l1tf: Not affected + mds: Not affected + meltdown: Not affected + mmio_stale_data: Mitigation of Clear buffers; SMT Host state unknown + reg_file_data_sampling: Not affected + retbleed: Mitigation of Enhanced IBRS + spec_rstack_overflow: Not affected + spec_store_bypass: Mitigation of SSB disabled via prctl + spectre_v1: Mitigation of usercopy\/swapgs barriers and __user pointer sanitization + spectre_v2: Mitigation of Enhanced \/ Automatic IBRS; IBPB: conditional; PBRSB-eIBRS: SW sequence; BHI: SW loop KVM: SW loop + srbds: Unknown: Dependent on hypervisor status + tsa: Not affected + tsx_async_abort: Not affected + vmscape: Not affected"}</JSON>
+  </System>
+  <Result>
+    <Identifier>pts/hackbench-1.0.0</Identifier>
+    <Title>Hackbench</Title>
+    <AppVersion></AppVersion>
+    <Arguments>1 thread</Arguments>
+    <Description>Count: 1 - Type: Thread</Description>
+    <Scale>Seconds</Scale>
+    <Proportion>LIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>hackbench_modified_RSS</Identifier>
+        <Value>21.369</Value>
+        <RawString>21.179:22.242:21.399:20.83:21.197</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-lpthread"},"test-run-times":"21.25:22.25:21.41:20.84:21.20"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+  <Result>
+    <Identifier>pts/hackbench-1.0.0</Identifier>
+    <Title>Hackbench</Title>
+    <AppVersion></AppVersion>
+    <Arguments>2 thread</Arguments>
+    <Description>Count: 2 - Type: Thread</Description>
+    <Scale>Seconds</Scale>
+    <Proportion>LIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>hackbench_modified_RSS</Identifier>
+        <Value>37.898</Value>
+        <RawString>38.414:38.146:37.133</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-lpthread"},"test-run-times":"38.43:38.17:37.17"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+  <Result>
+    <Identifier>pts/hackbench-1.0.0</Identifier>
+    <Title>Hackbench</Title>
+    <AppVersion></AppVersion>
+    <Arguments>4 thread</Arguments>
+    <Description>Count: 4 - Type: Thread</Description>
+    <Scale>Seconds</Scale>
+    <Proportion>LIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>hackbench_modified_RSS</Identifier>
+        <Value>43.466</Value>
+        <RawString>72.772:56.726:39.825:40.432:40.541:39.611:40.525:40.897:39.561:41.691:40.166:39.145:40.595:40.115:39.387</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-lpthread"},"test-run-times":"72.80:56.76:39.85:40.47:40.59:39.66:40.57:40.94:39.60:41.74:40.22:39.19:40.64:40.16:39.44"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+  <Result>
+    <Identifier>pts/hackbench-1.0.0</Identifier>
+    <Title>Hackbench</Title>
+    <AppVersion></AppVersion>
+    <Arguments>8 thread</Arguments>
+    <Description>Count: 8 - Type: Thread</Description>
+    <Scale>Seconds</Scale>
+    <Proportion>LIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>hackbench_modified_RSS</Identifier>
+        <Value>80.711</Value>
+        <RawString>80.681:80.202:81.249</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-lpthread"},"test-run-times":"80.76:80.27:81.32"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+  <Result>
+    <Identifier>pts/hackbench-1.0.0</Identifier>
+    <Title>Hackbench</Title>
+    <AppVersion></AppVersion>
+    <Arguments>1 process</Arguments>
+    <Description>Count: 1 - Type: Process</Description>
+    <Scale>Seconds</Scale>
+    <Proportion>LIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>hackbench_modified_RSS</Identifier>
+        <Value>10.681</Value>
+        <RawString>9.92:10.528:10.982:9.746:9.546:10.72:10.032:9.824:9.609:13.251:14.044:9.975</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-lpthread"},"test-run-times":"9.95:10.55:11.00:9.77:9.57:10.74:10.06:9.85:9.64:13.27:14.05:9.99"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+  <Result>
+    <Identifier>pts/hackbench-1.0.0</Identifier>
+    <Title>Hackbench</Title>
+    <AppVersion></AppVersion>
+    <Arguments>16 thread</Arguments>
+    <Description>Count: 16 - Type: Thread</Description>
+    <Scale>Seconds</Scale>
+    <Proportion>LIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>hackbench_modified_RSS</Identifier>
+        <Value>164.588</Value>
+        <RawString>162.645:165.724:165.395</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-lpthread"},"test-run-times":"162.76:165.83:165.50"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+  <Result>
+    <Identifier>pts/hackbench-1.0.0</Identifier>
+    <Title>Hackbench</Title>
+    <AppVersion></AppVersion>
+    <Arguments>2 process</Arguments>
+    <Description>Count: 2 - Type: Process</Description>
+    <Scale>Seconds</Scale>
+    <Proportion>LIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>hackbench_modified_RSS</Identifier>
+        <Value>18.981</Value>
+        <RawString>18.76:19.013:19.17</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-lpthread"},"test-run-times":"18.79:19.05:19.20"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+  <Result>
+    <Identifier>pts/hackbench-1.0.0</Identifier>
+    <Title>Hackbench</Title>
+    <AppVersion></AppVersion>
+    <Arguments>32 thread</Arguments>
+    <Description>Count: 32 - Type: Thread</Description>
+    <Scale>Seconds</Scale>
+    <Proportion>LIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>hackbench_modified_RSS</Identifier>
+        <Value></Value>
+        <RawString></RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-lpthread"},"test-run-times":"0.11:0.12:0.14","error":"The test quit with a non-zero exit status. The test quit with a non-zero exit status. The test quit with a non-zero exit status. E: Creating fdpair (error: Too many open files)"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+  <Result>
+    <Identifier>pts/hackbench-1.0.0</Identifier>
+    <Title>Hackbench</Title>
+    <AppVersion></AppVersion>
+    <Arguments>4 process</Arguments>
+    <Description>Count: 4 - Type: Process</Description>
+    <Scale>Seconds</Scale>
+    <Proportion>LIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>hackbench_modified_RSS</Identifier>
+        <Value>37.874</Value>
+        <RawString>37.172:38.358:38.092</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-lpthread"},"test-run-times":"37.22:38.41:38.14"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+  <Result>
+    <Identifier>pts/hackbench-1.0.0</Identifier>
+    <Title>Hackbench</Title>
+    <AppVersion></AppVersion>
+    <Arguments>8 process</Arguments>
+    <Description>Count: 8 - Type: Process</Description>
+    <Scale>Seconds</Scale>
+    <Proportion>LIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>hackbench_modified_RSS</Identifier>
+        <Value>79.761</Value>
+        <RawString>77.056:80.658:86.274:78.62:79.733:78.637:78.745:79.831:79.876:79.877:78.787:79.042</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-lpthread"},"test-run-times":"77.13:80.73:86.34:78.65:79.80:78.70:78.81:79.90:79.94:79.94:78.85:79.11"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+  <Result>
+    <Identifier>pts/hackbench-1.0.0</Identifier>
+    <Title>Hackbench</Title>
+    <AppVersion></AppVersion>
+    <Arguments>16 process</Arguments>
+    <Description>Count: 16 - Type: Process</Description>
+    <Scale>Seconds</Scale>
+    <Proportion>LIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>hackbench_modified_RSS</Identifier>
+        <Value>165.412</Value>
+        <RawString>161.664:176.632:163.086:164.984:164.828:165.122:162.985:167.389:165.066:164.496:163.284</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-lpthread"},"test-run-times":"161.76:176.73:163.19:165.07:164.92:165.21:163.08:167.48:165.17:164.59:163.37"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+  <Result>
+    <Identifier>pts/hackbench-1.0.0</Identifier>
+    <Title>Hackbench</Title>
+    <AppVersion></AppVersion>
+    <Arguments>32 process</Arguments>
+    <Description>Count: 32 - Type: Process</Description>
+    <Scale>Seconds</Scale>
+    <Proportion>LIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>hackbench_modified_RSS</Identifier>
+        <Value>337.253</Value>
+        <RawString>336.414:336.244:339.101</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-lpthread"},"test-run-times":"336.56:336.39:339.25"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+</PhoronixTestSuite>

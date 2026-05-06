@@ -1,0 +1,63 @@
+#####
+hackbench_baseline - Run 1
+2026-05-02 15:30:43
+#####
+Running with 8*40 (== 320) tasks.
+Time: 108.638
+
+#####
+hackbench_baseline - Run 2
+2026-05-02 15:32:17
+#####
+Running with 8*40 (== 320) tasks.
+Time: 89.762
+
+#####
+hackbench_baseline - Run 3
+2026-05-02 15:33:55
+#####
+Running with 8*40 (== 320) tasks.
+Time: 93.798
+
+#####
+hackbench_baseline - Run 4
+2026-05-02 15:38:03
+#####
+Running with 8*40 (== 320) tasks.
+Time: 243.866
+
+#####
+hackbench_baseline - Run 5
+2026-05-02 15:42:58
+#####
+Running with 8*40 (== 320) tasks.
+Time: 290.864
+
+#####
+hackbench_baseline - Run 6
+2026-05-02 15:44:20
+#####
+Running with 8*40 (== 320) tasks.
+Time: 77.893
+
+#####
+hackbench_baseline - Run 7
+2026-05-02 15:45:40
+#####
+Running with 8*40 (== 320) tasks.
+Time: 76.124
+
+#####
+hackbench_baseline - Run 8
+2026-05-02 15:47:43
+#####
+Running with 8*40 (== 320) tasks.
+Time: 119.337
+
+#####
+hackbench_baseline - Run 9
+2026-05-02 15:49:26
+#####
+Running with 8*40 (== 320) tasks.
+Time: 100.120
+

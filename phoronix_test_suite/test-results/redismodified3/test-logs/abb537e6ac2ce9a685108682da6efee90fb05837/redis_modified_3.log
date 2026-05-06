@@ -1,0 +1,105 @@
+#####
+redis_modified_3 - Run 1
+2026-05-05 17:21:48
+#####
+ test , rps , avg_latency_ms , min_latency_ms , p50_latency_ms , p95_latency_ms , p99_latency_ms , max_latency_ms 
+ SADD , 917128.25 , 8.267 , 0.104 , 7.687 , 14.615 , 19.519 , 66.431 
+
+#####
+redis_modified_3 - Run 2
+2026-05-05 17:22:53
+#####
+ test , rps , avg_latency_ms , min_latency_ms , p50_latency_ms , p95_latency_ms , p99_latency_ms , max_latency_ms 
+ SADD , 843554.44 , 9.010 , 0.112 , 8.311 , 16.127 , 21.055 , 55.807 
+
+#####
+redis_modified_3 - Run 3
+2026-05-05 17:23:54
+#####
+ test , rps , avg_latency_ms , min_latency_ms , p50_latency_ms , p95_latency_ms , p99_latency_ms , max_latency_ms 
+ SADD , 917448.00 , 8.266 , 0.104 , 7.671 , 14.815 , 19.439 , 70.655 
+
+#####
+redis_modified_3 - Run 4
+2026-05-05 17:24:55
+#####
+ test , rps , avg_latency_ms , min_latency_ms , p50_latency_ms , p95_latency_ms , p99_latency_ms , max_latency_ms 
+ SADD , 925668.81 , 8.186 , 0.112 , 7.607 , 14.751 , 19.423 , 51.007 
+
+#####
+redis_modified_3 - Run 5
+2026-05-05 17:25:56
+#####
+ test , rps , avg_latency_ms , min_latency_ms , p50_latency_ms , p95_latency_ms , p99_latency_ms , max_latency_ms 
+ SADD , 921709.94 , 8.231 , 0.096 , 7.655 , 14.711 , 19.583 , 62.463 
+
+#####
+redis_modified_3 - Run 6
+2026-05-05 17:26:57
+#####
+ test , rps , avg_latency_ms , min_latency_ms , p50_latency_ms , p95_latency_ms , p99_latency_ms , max_latency_ms 
+ SADD , 913158.62 , 8.316 , 0.104 , 7.711 , 14.951 , 19.759 , 68.479 
+
+#####
+redis_modified_3 - Run 7
+2026-05-05 17:27:59
+#####
+ test , rps , avg_latency_ms , min_latency_ms , p50_latency_ms , p95_latency_ms , p99_latency_ms , max_latency_ms 
+ SADD , 893958.62 , 8.523 , 0.104 , 7.951 , 15.095 , 19.839 , 47.935 
+
+#####
+redis_modified_3 - Run 8
+2026-05-05 17:29:00
+#####
+ test , rps , avg_latency_ms , min_latency_ms , p50_latency_ms , p95_latency_ms , p99_latency_ms , max_latency_ms 
+ SADD , 912908.50 , 8.310 , 0.104 , 7.703 , 14.927 , 19.583 , 60.895 
+
+#####
+redis_modified_3 - Run 9
+2026-05-05 17:30:01
+#####
+ test , rps , avg_latency_ms , min_latency_ms , p50_latency_ms , p95_latency_ms , p99_latency_ms , max_latency_ms 
+ SADD , 921353.25 , 8.218 , 0.104 , 7.679 , 14.687 , 19.231 , 49.759 
+
+#####
+redis_modified_3 - Run 10
+2026-05-05 17:31:02
+#####
+ test , rps , avg_latency_ms , min_latency_ms , p50_latency_ms , p95_latency_ms , p99_latency_ms , max_latency_ms 
+ SADD , 916539.88 , 8.286 , 0.104 , 7.703 , 14.855 , 19.647 , 58.975 
+
+#####
+redis_modified_3 - Run 11
+2026-05-05 17:32:08
+#####
+ test , rps , avg_latency_ms , min_latency_ms , p50_latency_ms , p95_latency_ms , p99_latency_ms , max_latency_ms 
+ SADD , 847457.62 , 8.981 , 0.160 , 8.159 , 16.575 , 21.983 , 45.055 
+
+#####
+redis_modified_3 - Run 12
+2026-05-05 17:33:09
+#####
+ test , rps , avg_latency_ms , min_latency_ms , p50_latency_ms , p95_latency_ms , p99_latency_ms , max_latency_ms 
+ SADD , 916741.50 , 8.271 , 0.096 , 7.695 , 14.783 , 19.615 , 64.095 
+
+#####
+redis_modified_3 - Run 13
+2026-05-05 17:34:11
+#####
+ test , rps , avg_latency_ms , min_latency_ms , p50_latency_ms , p95_latency_ms , p99_latency_ms , max_latency_ms 
+ SADD , 904371.75 , 8.425 , 0.128 , 7.863 , 14.935 , 19.551 , 44.319 
+
+#####
+redis_modified_3 - Run 14
+2026-05-05 17:35:12
+#####
+ test , rps , avg_latency_ms , min_latency_ms , p50_latency_ms , p95_latency_ms , p99_latency_ms , max_latency_ms 
+ SADD , 908843.06 , 8.358 , 0.112 , 7.759 , 15.127 , 19.999 , 58.719 
+
+#####
+redis_modified_3 - Run 15
+2026-05-05 17:36:12
+#####
+ test , rps , avg_latency_ms , min_latency_ms , p50_latency_ms , p95_latency_ms , p99_latency_ms , max_latency_ms 
+ SADD , 908199.19 , 8.357 , 0.104 , 7.767 , 15.007 , 19.951 , 53.535 
+

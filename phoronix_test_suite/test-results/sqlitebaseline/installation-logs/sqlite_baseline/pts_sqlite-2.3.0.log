@@ -1,0 +1,110 @@
+Configuring SQLite version 3.50.4
+Host System...x86_64-pc-linux-gnu
+Build System...x86_64-pc-linux-gnu
+Source dir = /home/saraj/.phoronix-test-suite/installed-tests/pts/sqlite-2.3.0/sqlite-autoconf-3500400
+Build dir  = /home/saraj/.phoronix-test-suite/installed-tests/pts/sqlite-2.3.0/sqlite-autoconf-3500400
+C compiler... cc  
+C++ compiler... c++  
+Build C compiler...cc
+Checking for stdlib.h...ok
+Checking for sys/types.h...ok
+Checking if -D_FILE_OFFSET_BITS=64 is needed...no
+SQLITE_DEBUG build? no
+Looking for install ... /usr/bin/install
+Checking for int8_t...ok
+Checking for int16_t...ok
+Checking for int32_t...ok
+Checking for int64_t...ok
+Checking for intptr_t...ok
+Checking for uint8_t...ok
+Checking for uint16_t...ok
+Checking for uint32_t...ok
+Checking for uint64_t...ok
+Checking for uintptr_t...ok
+Checking for gmtime_r...ok
+Checking for isnan...ok
+Checking for localtime_r...ok
+Checking for localtime_s...not found
+Checking for strchrnul...ok
+Checking for usleep...ok
+Checking for utime...ok
+Checking for pread...ok
+Checking for pread64...ok
+Checking for pwrite...ok
+Checking for pwrite64...ok
+Checking libs for fdatasync...none needed
+Checking libs for nanosleep...none needed
+Checking for sys/types.h...(cached) ok
+Checking for sys/stat.h...ok
+Checking for dlfcn.h...ok
+Checking for unistd.h...ok
+Checking for stdlib.h...ok
+Checking for malloc.h...ok
+Checking for memory.h...ok
+Checking for string.h...ok
+Checking for strings.h...ok
+Checking for inttypes.h...ok
+Checking for zlib.h...ok
+Checking libs for deflate...-lz
+Link library statically into the CLI shell? yes
+Statically link CLI shell? no
+Checking whether the C compiler accepts -rpath /home/saraj/.phoronix-test-suite/installed-tests/pts/sqlite-2.3.0//sqlite_//lib...no
+Checking whether the C compiler accepts -Wl,-rpath,/home/saraj/.phoronix-test-suite/installed-tests/pts/sqlite-2.3.0//sqlite_//lib...yes
+Support threadsafe operation? Checking for libs...
+Checking libs for pthread_create...none needed
+Checking libs for pthread_mutexattr_init...none needed
+Checking libs for dlopen...none needed
+Loadable extension support enabled.
+Checking libs for ceil...-lm
+Enabling math SQL functions
+ICU support is disabled.
+Checking for line-editing capability...
+Line-editing support for the sqlite3 shell: none
+Build shared library? yes
+Build static library? yes
+Feature flags...
+  - fts3
+  - fts4
+  - fts5
+  - geopoly
+  - rtree
+  - session
+  - update-limit
+  - memsys5
+  - memsys3
+  - scanstatus
+  + json
+Library feature flags: -DSQLITE_ENABLE_MATH_FUNCTIONS -DSQLITE_THREADSAFE=1
+Shell options: -DSQLITE_HAVE_ZLIB=1
+Created Makefile from Makefile.in
+Created sqlite3.pc from sqlite3.pc.in
+Created sqlite_cfg.h
+cc -c /home/saraj/.phoronix-test-suite/installed-tests/pts/sqlite-2.3.0/sqlite-autoconf-3500400/sqlite3.c -o sqlite3.o -O2 -g  -I. -fPIC  -DSQLITE_ENABLE_MATH_FUNCTIONS -DSQLITE_THREADSAFE=1
+cc -o libsqlite3.so  sqlite3.o -shared \
+	 -Wl,-rpath,/home/saraj/.phoronix-test-suite/installed-tests/pts/sqlite-2.3.0//sqlite_//lib  -lm  -lz    \
+	 
+ar cr libsqlite3.a sqlite3.o
+cc -o sqlite3 \
+	/home/saraj/.phoronix-test-suite/installed-tests/pts/sqlite-2.3.0/sqlite-autoconf-3500400/shell.c /home/saraj/.phoronix-test-suite/installed-tests/pts/sqlite-2.3.0/sqlite-autoconf-3500400/sqlite3.c -Wl,-rpath,/home/saraj/.phoronix-test-suite/installed-tests/pts/sqlite-2.3.0//sqlite_//lib  -lm  -lz    \
+	 \
+	-I. -DSQLITE_ENABLE_MATH_FUNCTIONS -DSQLITE_THREADSAFE=1 -DSQLITE_HAVE_ZLIB=1 \
+	-O2 -g    \
+	 
++ /usr/bin/install -d /home/saraj/.phoronix-test-suite/installed-tests/pts/sqlite-2.3.0//sqlite_//lib
+if [ x != "x" ] && [ -f "" ]; then \
+	/usr/bin/install  "/home/saraj/.phoronix-test-suite/installed-tests/pts/sqlite-2.3.0//sqlite_//lib"; \
+fi
+/usr/bin/install libsqlite3.so "/home/saraj/.phoronix-test-suite/installed-tests/pts/sqlite-2.3.0//sqlite_//lib"
+Setting up libsqlite3.so version symlinks...
+lrwxrwxrwx 1 saraj saraj      20 মে        2 12:57 libsqlite3.so -> libsqlite3.so.3.50.4
+lrwxrwxrwx 1 saraj saraj      20 মে        2 12:57 libsqlite3.so.0 -> libsqlite3.so.3.50.4
+-rwxr-xr-x 1 saraj saraj 4942608 মে        2 12:57 libsqlite3.so.3.50.4
+/usr/bin/install -m 0644 libsqlite3.a "/home/saraj/.phoronix-test-suite/installed-tests/pts/sqlite-2.3.0//sqlite_//lib"
++ /usr/bin/install -d /home/saraj/.phoronix-test-suite/installed-tests/pts/sqlite-2.3.0//sqlite_//bin
+/usr/bin/install sqlite3 "/home/saraj/.phoronix-test-suite/installed-tests/pts/sqlite-2.3.0//sqlite_//bin"
++ /usr/bin/install -d /home/saraj/.phoronix-test-suite/installed-tests/pts/sqlite-2.3.0//sqlite_//include
+/usr/bin/install -m 0644 /home/saraj/.phoronix-test-suite/installed-tests/pts/sqlite-2.3.0/sqlite-autoconf-3500400/sqlite3.h /home/saraj/.phoronix-test-suite/installed-tests/pts/sqlite-2.3.0/sqlite-autoconf-3500400/sqlite3ext.h "/home/saraj/.phoronix-test-suite/installed-tests/pts/sqlite-2.3.0//sqlite_//include"
++ /usr/bin/install -d /home/saraj/.phoronix-test-suite/installed-tests/pts/sqlite-2.3.0//sqlite_//lib/pkgconfig
+/usr/bin/install -m 0644 sqlite3.pc "/home/saraj/.phoronix-test-suite/installed-tests/pts/sqlite-2.3.0//sqlite_//lib/pkgconfig"
++ /usr/bin/install -d /home/saraj/.phoronix-test-suite/installed-tests/pts/sqlite-2.3.0//sqlite_//share/man/man1
+/usr/bin/install -m 0644 /home/saraj/.phoronix-test-suite/installed-tests/pts/sqlite-2.3.0/sqlite-autoconf-3500400/sqlite3.1 "/home/saraj/.phoronix-test-suite/installed-tests/pts/sqlite-2.3.0//sqlite_//share/man/man1"

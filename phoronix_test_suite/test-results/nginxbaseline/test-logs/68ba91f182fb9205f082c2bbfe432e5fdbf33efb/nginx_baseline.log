@@ -1,0 +1,40 @@
+#####
+nginx_baseline - Run 1
+2026-05-02 13:59:06
+#####
+Running 2m test @ https://127.0.0.1:8089/test.html
+  4 threads and 1000 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency    71.76ms   76.59ms   1.98s    98.96%
+    Req/Sec     3.73k   549.49     5.64k    78.29%
+  1313549 requests in 1.50m, 144.71GB read
+Requests/sec:  14585.26
+Transfer/sec:      1.61GB
+
+#####
+nginx_baseline - Run 2
+2026-05-02 14:00:40
+#####
+Running 2m test @ https://127.0.0.1:8089/test.html
+  4 threads and 1000 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency    68.95ms   53.86ms   1.62s    98.55%
+    Req/Sec     3.72k   601.95     5.26k    79.11%
+  1314488 requests in 1.50m, 144.81GB read
+Requests/sec:  14593.63
+Transfer/sec:      1.61GB
+
+#####
+nginx_baseline - Run 3
+2026-05-02 14:02:12
+#####
+Running 2m test @ https://127.0.0.1:8089/test.html
+  4 threads and 1000 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency    71.66ms   67.75ms   2.00s    98.81%
+    Req/Sec     3.66k   589.67     5.35k    81.67%
+  1294016 requests in 1.50m, 142.57GB read
+  Socket errors: connect 0, read 0, write 0, timeout 1
+Requests/sec:  14365.72
+Transfer/sec:      1.58GB
+

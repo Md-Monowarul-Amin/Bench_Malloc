@@ -1,0 +1,70 @@
+#####
+redisModifiedRss - Run 1
+2026-05-06 02:50:38
+#####
+ test , rps , avg_latency_ms , min_latency_ms , p50_latency_ms , p95_latency_ms , p99_latency_ms , max_latency_ms 
+ GET , 1014610.44 , 14.890 , 0.600 , 14.823 , 21.647 , 27.359 , 68.799 
+
+#####
+redisModifiedRss - Run 2
+2026-05-06 02:51:38
+#####
+ test , rps , avg_latency_ms , min_latency_ms , p50_latency_ms , p95_latency_ms , p99_latency_ms , max_latency_ms 
+ GET , 937172.00 , 15.964 , 0.408 , 15.479 , 26.191 , 35.071 , 117.439 
+
+#####
+redisModifiedRss - Run 3
+2026-05-06 02:52:35
+#####
+ test , rps , avg_latency_ms , min_latency_ms , p50_latency_ms , p95_latency_ms , p99_latency_ms , max_latency_ms 
+ GET , 989315.38 , 15.209 , 0.592 , 15.007 , 23.295 , 30.607 , 95.423 
+
+#####
+redisModifiedRss - Run 4
+2026-05-06 02:53:32
+#####
+ test , rps , avg_latency_ms , min_latency_ms , p50_latency_ms , p95_latency_ms , p99_latency_ms , max_latency_ms 
+ GET , 1004258.06 , 14.862 , 0.216 , 14.903 , 21.935 , 28.927 , 80.767 
+
+#####
+redisModifiedRss - Run 5
+2026-05-06 02:54:30
+#####
+ test , rps , avg_latency_ms , min_latency_ms , p50_latency_ms , p95_latency_ms , p99_latency_ms , max_latency_ms 
+ GET , 989100.12 , 15.376 , 0.600 , 15.183 , 22.239 , 29.247 , 81.983 
+
+#####
+redisModifiedRss - Run 6
+2026-05-06 02:55:26
+#####
+ test , rps , avg_latency_ms , min_latency_ms , p50_latency_ms , p95_latency_ms , p99_latency_ms , max_latency_ms 
+ GET , 1019118.69 , 14.722 , 0.352 , 14.719 , 21.455 , 27.679 , 72.127 
+
+#####
+redisModifiedRss - Run 7
+2026-05-06 02:56:23
+#####
+ test , rps , avg_latency_ms , min_latency_ms , p50_latency_ms , p95_latency_ms , p99_latency_ms , max_latency_ms 
+ GET , 994016.06 , 15.067 , 0.256 , 15.039 , 22.607 , 28.415 , 70.847 
+
+#####
+redisModifiedRss - Run 8
+2026-05-06 02:57:19
+#####
+ test , rps , avg_latency_ms , min_latency_ms , p50_latency_ms , p95_latency_ms , p99_latency_ms , max_latency_ms 
+ GET , 1014692.75 , 14.700 , 0.512 , 14.751 , 21.631 , 27.375 , 69.887 
+
+#####
+redisModifiedRss - Run 9
+2026-05-06 02:58:16
+#####
+ test , rps , avg_latency_ms , min_latency_ms , p50_latency_ms , p95_latency_ms , p99_latency_ms , max_latency_ms 
+ GET , 1012555.69 , 14.728 , 0.408 , 14.759 , 21.871 , 28.335 , 69.311 
+
+#####
+redisModifiedRss - Run 10
+2026-05-06 02:59:10
+#####
+ test , rps , avg_latency_ms , min_latency_ms , p50_latency_ms , p95_latency_ms , p99_latency_ms , max_latency_ms 
+ GET , 1003774.19 , 15.110 , 0.576 , 14.847 , 22.319 , 29.327 , 90.687 
+

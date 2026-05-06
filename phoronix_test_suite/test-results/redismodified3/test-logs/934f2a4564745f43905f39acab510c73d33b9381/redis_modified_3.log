@@ -1,0 +1,21 @@
+#####
+redis_modified_3 - Run 1
+2026-05-05 17:37:40
+#####
+ test , rps , avg_latency_ms , min_latency_ms , p50_latency_ms , p95_latency_ms , p99_latency_ms , max_latency_ms 
+ SET , 692540.00 , 22.105 , 0.408 , 21.135 , 35.327 , 43.775 , 107.775 
+
+#####
+redis_modified_3 - Run 2
+2026-05-05 17:39:00
+#####
+ test , rps , avg_latency_ms , min_latency_ms , p50_latency_ms , p95_latency_ms , p99_latency_ms , max_latency_ms 
+ SET , 680151.81 , 22.627 , 0.504 , 21.711 , 35.327 , 43.455 , 92.863 
+
+#####
+redis_modified_3 - Run 3
+2026-05-05 17:40:21
+#####
+ test , rps , avg_latency_ms , min_latency_ms , p50_latency_ms , p95_latency_ms , p99_latency_ms , max_latency_ms 
+ SET , 662672.94 , 23.186 , 0.352 , 21.823 , 38.143 , 49.599 , 137.983 
+

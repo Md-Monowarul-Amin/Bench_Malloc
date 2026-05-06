@@ -1,0 +1,42 @@
+#####
+apache_baseline - Run 1
+2026-05-02 14:31:33
+#####
+Running 2m test @ http://127.0.0.1:8088/test.html
+  4 threads and 200 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency    33.71ms   44.88ms 325.89ms   81.15%
+    Req/Sec     5.83k     0.95k    9.42k    70.94%
+  2090101 requests in 1.50m, 230.24GB read
+  Socket errors: connect 0, read 6295, write 0, timeout 0
+Requests/sec:  23213.07
+Transfer/sec:      2.56GB
+
+#####
+apache_baseline - Run 2
+2026-05-02 14:33:07
+#####
+Running 2m test @ http://127.0.0.1:8088/test.html
+  4 threads and 200 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency    34.58ms   46.27ms 406.44ms   81.42%
+    Req/Sec     5.73k     0.92k    9.44k    70.33%
+  2053117 requests in 1.50m, 226.16GB read
+  Socket errors: connect 0, read 620, write 0, timeout 0
+Requests/sec:  22803.39
+Transfer/sec:      2.51GB
+
+#####
+apache_baseline - Run 3
+2026-05-02 14:34:39
+#####
+Running 2m test @ http://127.0.0.1:8088/test.html
+  4 threads and 200 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency    32.91ms   43.42ms 342.55ms   80.96%
+    Req/Sec     5.71k     0.85k    8.64k    70.94%
+  2046183 requests in 1.50m, 225.40GB read
+  Socket errors: connect 0, read 1010, write 0, timeout 0
+Requests/sec:  22727.49
+Transfer/sec:      2.50GB
+

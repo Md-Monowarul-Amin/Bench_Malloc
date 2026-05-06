@@ -1,0 +1,21 @@
+#####
+hackbench_baseline - Run 1
+2026-05-02 15:54:06
+#####
+Running with 16*40 (== 640) tasks.
+Time: 174.103
+
+#####
+hackbench_baseline - Run 2
+2026-05-02 15:57:08
+#####
+Running with 16*40 (== 640) tasks.
+Time: 177.573
+
+#####
+hackbench_baseline - Run 3
+2026-05-02 16:00:09
+#####
+Running with 16*40 (== 640) tasks.
+Time: 178.870
+

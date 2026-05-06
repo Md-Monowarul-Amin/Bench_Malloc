@@ -1,0 +1,1008 @@
+#####
+openssl_baseline - Run 1
+2026-05-02 09:12:19
+#####
+Forked child 0
+Forked child 1
+Forked child 2
++DTP:4096:private:rsa sign:30
++DTP:4096:private:rsa sign:30
++DTP:4096:private:rsa sign:30
++DTP:4096:private:rsa sign:30
++R1:5288:4096:30.00
++DTP:4096:public:rsa verify:30
++R1:4676:4096:30.00
++DTP:4096:public:rsa verify:30
++R1:5491:4096:30.01
++DTP:4096:public:rsa verify:30
++R1:4960:4096:30.01
++DTP:4096:public:rsa verify:30
++R2:336419:4096:30.00
++DTP:4096:public:rsa encrypt:30
++R2:344306:4096:30.00
++DTP:4096:public:rsa encrypt:30
++R2:338803:4096:30.00
++DTP:4096:public:rsa encrypt:30
++R2:266842:4096:30.00
++DTP:4096:public:rsa encrypt:30
++R3:346371:4096:30.00
++R3:284595:4096:30.01
++R3:334880:4096:30.00
++R3:311886:4096:30.00
++DTP:4096:private:rsa decrypt:30
++DTP:4096:private:rsa decrypt:30
++DTP:4096:private:rsa decrypt:30
++DTP:4096:private:rsa decrypt:30
++R4:4531:4096:30.00
++R4:5237:4096:30.00
++R4:5299:4096:30.00
++R4:4537:4096:30.00
++DTP:rsa4096:keygen:30
++DTP:rsa4096:keygen:30
++DTP:rsa4096:keygen:30
++DTP:rsa4096:keygen:30
++R15:44:rsa4096:30.16
++DTP:rsa4096:encaps:30
++R15:36:rsa4096:30.13
++DTP:rsa4096:encaps:30
++R15:46:rsa4096:31.08
++DTP:rsa4096:encaps:30
++R15:40:rsa4096:30.67
++DTP:rsa4096:encaps:30
++R16:292756:rsa4096:30.00
++DTP:rsa4096:decaps:30
++R16:314010:rsa4096:30.00
++DTP:rsa4096:decaps:30
++R16:298796:rsa4096:30.00
++DTP:rsa4096:decaps:30
++R16:290143:rsa4096:30.01
++DTP:rsa4096:decaps:30
++R17:4950:rsa4096:30.02
++R17:4673:rsa4096:30.04
++R17:4809:rsa4096:30.01
++DTP:rsa4096:keygen:30
++R17:4408:rsa4096:30.00
++DTP:rsa4096:keygen:30
++DTP:rsa4096:keygen:30
++DTP:rsa4096:keygen:30
++R18:19:rsa4096:30.11
++DTP:rsa4096:signs:30
++R18:18:rsa4096:30.22
++DTP:rsa4096:signs:30
++R18:18:rsa4096:32.05
++DTP:rsa4096:signs:30
++R18:22:rsa4096:31.45
++DTP:rsa4096:signs:30
++R19:2553:rsa4096:30.02
++DTP:rsa4096:verify:30
++R19:2309:rsa4096:30.03
++DTP:rsa4096:verify:30
++R19:2456:rsa4096:30.00
++DTP:rsa4096:verify:30
++R19:2444:rsa4096:30.02
++DTP:rsa4096:verify:30
++R20:152051:rsa4096:30.00
++R20:162100:rsa4096:30.00
++R20:165808:rsa4096:30.00
++R20:168121:rsa4096:30.00
+Forked child 3
+Got: +F2:4:4096:165.278241:8894.733333:10396.200000:151.233333 from 0
+Got: +F8:4:1.480051:9959.866667:160.246584 from 0
+Got: +F9:4:0.561622:81.866667:5526.933333 from 0
+Got: +F2:4:4096:176.266667:11213.966667:9483.338887:174.566667 from 1
+Got: +F8:4:1.194822:10467.000000:155.559254 from 1
+Got: +F9:4:0.631020:85.043304:5068.366667 from 1
+Got: +F2:4:4096:155.866667:11476.866667:11545.700000:151.033333 from 2
+Got: +F8:4:1.458886:9758.533333:164.890073 from 2
+Got: +F9:4:0.699523:81.412392:5604.033333 from 2
+Got: +F2:4:4096:182.972343:11293.433333:11162.666667:176.633333 from 3
+Got: +F8:4:1.304206:9668.210596:146.933333 from 3
+Got: +F9:4:0.595632:76.889777:5403.333333 from 3
+version: 4.0.0
+built on: Sat May  2 06:50:45 2026 UTC
+options: bn(64,64)
+compiler: gcc -fPIC -pthread -m64 -Wa,--noexecstack -Wall -O3 -DL_ENDIAN -DOPENSSL_PIC -DNDEBUG
+CPUINFO: OPENSSL_ia32cap=0xfffab2234f8bffff:0x0000001c009c47ab:0x00000000bc000400:0x0000000000000000:0x0000000000000000
+                   sign    verify    encrypt   decrypt   sign/s verify/s  encr./s  decr./s
+rsa  4096 bits 0.001470s 0.000023s 0.000023s 0.001530s    680.4  42879.0  42587.9    653.5
+                               keygen    encaps    decaps keygens/s  encaps/s  decaps/s
+                    rsa4096 0.183892s 0.000025s 0.001593s       5.4   39853.6     627.6
+                               keygen     signs    verify keygens/s    sign/s  verify/s
+                    rsa4096 0.401962s 0.003075s 0.000046s       2.5     325.2   21602.7
+
+#####
+openssl_baseline - Run 2
+2026-05-02 09:17:27
+#####
+Forked child 0
+Forked child 1
+Forked child 2
++DTP:4096:private:rsa sign:30
++DTP:4096:private:rsa sign:30
++DTP:4096:private:rsa sign:30
++DTP:4096:private:rsa sign:30
++R1:2405:4096:30.00
++DTP:4096:public:rsa verify:30
++R1:2481:4096:30.02
++DTP:4096:public:rsa verify:30
++R1:2365:4096:30.02
++DTP:4096:public:rsa verify:30
++R1:2462:4096:30.02
++DTP:4096:public:rsa verify:30
++R2:287738:4096:30.00
++DTP:4096:public:rsa encrypt:30
++R2:291718:4096:30.00
++DTP:4096:public:rsa encrypt:30
++R2:287631:4096:30.00
++DTP:4096:public:rsa encrypt:30
++R2:283988:4096:30.00
++DTP:4096:public:rsa encrypt:30
++R3:442848:4096:30.00
++R3:446515:4096:30.00
++DTP:4096:private:rsa decrypt:30
++R3:451623:4096:30.00
++DTP:4096:private:rsa decrypt:30
++DTP:4096:private:rsa decrypt:30
++R3:449460:4096:30.00
++DTP:4096:private:rsa decrypt:30
++R4:6491:4096:30.00
++R4:6778:4096:30.00
++R4:6431:4096:30.00
++R4:6605:4096:30.01
++DTP:rsa4096:keygen:30
++DTP:rsa4096:keygen:30
++DTP:rsa4096:keygen:30
++DTP:rsa4096:keygen:30
++R15:53:rsa4096:30.09
++DTP:rsa4096:encaps:30
++R15:46:rsa4096:30.04
++DTP:rsa4096:encaps:30
++R15:53:rsa4096:30.53
++DTP:rsa4096:encaps:30
++R15:56:rsa4096:30.84
++DTP:rsa4096:encaps:30
++R16:406570:rsa4096:30.00
++DTP:rsa4096:decaps:30
++R16:407163:rsa4096:30.00
++DTP:rsa4096:decaps:30
++R16:398802:rsa4096:30.00
++DTP:rsa4096:decaps:30
++R16:405958:rsa4096:30.00
++DTP:rsa4096:decaps:30
++R17:6131:rsa4096:30.01
++R17:6229:rsa4096:30.00
++DTP:rsa4096:keygen:30
++DTP:rsa4096:keygen:30
++R17:6099:rsa4096:30.01
++DTP:rsa4096:keygen:30
++R17:6162:rsa4096:30.00
++DTP:rsa4096:keygen:30
++R18:53:rsa4096:30.56
++DTP:rsa4096:signs:30
++R18:67:rsa4096:30.32
++DTP:rsa4096:signs:30
++R18:58:rsa4096:30.46
++DTP:rsa4096:signs:30
++R18:56:rsa4096:30.40
++DTP:rsa4096:signs:30
++R19:6619:rsa4096:30.00
++DTP:rsa4096:verify:30
++R19:6432:rsa4096:30.00
++DTP:rsa4096:verify:30
++R19:6430:rsa4096:30.00
++DTP:rsa4096:verify:30
++R19:6589:rsa4096:30.00
++DTP:rsa4096:verify:30
++R20:410801:rsa4096:30.00
++R20:404268:rsa4096:30.00
++R20:407139:rsa4096:30.00
++R20:416149:rsa4096:30.00
+Forked child 3
+Got: +F2:4:4096:82.644903:9723.933333:14883.833333:214.366667 from 0
+Got: +F8:4:1.815824:13531.933333:205.400000 from 0
+Got: +F9:4:1.842105:219.633333:13871.633333 from 0
+Got: +F2:4:4096:78.780813:9587.700000:15054.100000:225.933333 from 1
+Got: +F8:4:1.761383:13552.333333:204.298567 from 1
+Got: +F9:4:1.734293:220.633333:13693.366667 from 1
+Got: +F2:4:4096:80.166667:9591.266667:14761.600000:216.366667 from 2
+Got: +F8:4:1.531292:13572.100000:207.633333 from 2
+Got: +F9:4:2.209763:214.400000:13475.600000 from 2
+Got: +F2:4:4096:82.011992:9466.266667:14982.000000:220.093302 from 3
+Got: +F8:4:1.735997:13293.400000:203.232256 from 3
+Got: +F9:4:1.904137:214.333333:13571.300000 from 3
+version: 4.0.0
+built on: Sat May  2 06:50:45 2026 UTC
+options: bn(64,64)
+compiler: gcc -fPIC -pthread -m64 -Wa,--noexecstack -Wall -O3 -DL_ENDIAN -DOPENSSL_PIC -DNDEBUG
+CPUINFO: OPENSSL_ia32cap=0xfffab2234f8bffff:0x0000001c009c47ab:0x00000000bc000400:0x0000000000000000:0x0000000000000000
+                   sign    verify    encrypt   decrypt   sign/s verify/s  encr./s  decr./s
+rsa  4096 bits 0.003090s 0.000026s 0.000017s 0.001141s    323.6  38369.2  59681.5    876.8
+                               keygen    encaps    decaps keygens/s  encaps/s  decaps/s
+                    rsa4096 0.146103s 0.000019s 0.001219s       6.8   53949.8     820.6
+                               keygen     signs    verify keygens/s    sign/s  verify/s
+                    rsa4096 0.130034s 0.001151s 0.000018s       7.7     869.0   54611.9
+
+#####
+openssl_baseline - Run 3
+2026-05-02 09:22:35
+#####
+Forked child 0
+Forked child 1
+Forked child 2
++DTP:4096:private:rsa sign:30
++DTP:4096:private:rsa sign:30
++DTP:4096:private:rsa sign:30
++DTP:4096:private:rsa sign:30
++R1:6188:4096:30.00
++DTP:4096:public:rsa verify:30
++R1:6141:4096:30.01
++DTP:4096:public:rsa verify:30
++R1:6172:4096:30.00
++DTP:4096:public:rsa verify:30
++R1:5997:4096:30.01
++DTP:4096:public:rsa verify:30
++R2:410922:4096:30.00
++DTP:4096:public:rsa encrypt:30
++R2:418109:4096:30.00
++DTP:4096:public:rsa encrypt:30
++R2:403974:4096:30.00
++DTP:4096:public:rsa encrypt:30
++R2:411178:4096:30.00
++DTP:4096:public:rsa encrypt:30
++R3:407332:4096:30.00
++DTP:4096:private:rsa decrypt:30
++R3:403131:4096:30.00
++R3:411943:4096:30.00
++DTP:4096:private:rsa decrypt:30
++DTP:4096:private:rsa decrypt:30
++R3:411715:4096:30.00
++DTP:4096:private:rsa decrypt:30
++R4:5656:4096:30.00
++R4:5611:4096:30.00
++R4:5623:4096:30.00
++R4:5403:4096:30.01
++DTP:rsa4096:keygen:30
++DTP:rsa4096:keygen:30
++DTP:rsa4096:keygen:30
++DTP:rsa4096:keygen:30
++R15:45:rsa4096:30.50
++DTP:rsa4096:encaps:30
++R15:38:rsa4096:30.78
++DTP:rsa4096:encaps:30
++R15:40:rsa4096:31.41
++DTP:rsa4096:encaps:30
++R15:42:rsa4096:31.85
++DTP:rsa4096:encaps:30
++R16:279443:rsa4096:30.00
++DTP:rsa4096:decaps:30
++R16:267154:rsa4096:30.00
++DTP:rsa4096:decaps:30
++R16:259941:rsa4096:30.00
++DTP:rsa4096:decaps:30
++R16:263540:rsa4096:30.00
++DTP:rsa4096:decaps:30
++R17:5055:rsa4096:30.00
++R17:4901:rsa4096:30.00
++R17:4609:rsa4096:30.01
++R17:4980:rsa4096:30.01
++DTP:rsa4096:keygen:30
++DTP:rsa4096:keygen:30
++DTP:rsa4096:keygen:30
++DTP:rsa4096:keygen:30
++R18:35:rsa4096:30.28
++DTP:rsa4096:signs:30
++R18:36:rsa4096:30.23
++DTP:rsa4096:signs:30
++R18:35:rsa4096:30.81
++DTP:rsa4096:signs:30
++R18:37:rsa4096:30.75
++DTP:rsa4096:signs:30
++R19:5097:rsa4096:30.00
++DTP:rsa4096:verify:30
++R19:5171:rsa4096:30.01
++DTP:rsa4096:verify:30
++R19:5295:rsa4096:30.00
++DTP:rsa4096:verify:30
++R19:5467:rsa4096:30.00
++DTP:rsa4096:verify:30
++R20:352662:rsa4096:30.00
++R20:362156:rsa4096:30.00
++R20:351111:rsa4096:30.00
++R20:354970:rsa4096:30.00
+Forked child 3
+Got: +F2:4:4096:206.266667:13697.400000:13577.733333:188.533333 from 0
+Got: +F8:4:1.475410:9314.766667:168.500000 from 0
+Got: +F9:4:1.135995:176.500000:11703.700000 from 0
+Got: +F2:4:4096:204.631789:13936.966667:13437.700000:187.033333 from 1
+Got: +F8:4:1.318681:8784.666667:165.944685 from 1
+Got: +F9:4:1.155878:169.900000:11755.400000 from 1
+Got: +F2:4:4096:199.833389:13705.933333:13723.833333:180.039987 from 2
+Got: +F8:4:1.273480:8664.700000:153.582139 from 2
+Got: +F9:4:1.203252:182.233333:11832.333333 from 2
+Got: +F2:4:4096:205.733333:13465.800000:13731.433333:187.433333 from 3
+Got: +F8:4:1.234568:8905.133333:163.366667 from 3
+Got: +F9:4:1.190870:172.309230:12071.866667 from 3
+version: 4.0.0
+built on: Sat May  2 06:50:45 2026 UTC
+options: bn(64,64)
+compiler: gcc -fPIC -pthread -m64 -Wa,--noexecstack -Wall -O3 -DL_ENDIAN -DOPENSSL_PIC -DNDEBUG
+CPUINFO: OPENSSL_ia32cap=0xfffab2234f8bffff:0x0000001c009c47ab:0x00000000bc000400:0x0000000000000000:0x0000000000000000
+                   sign    verify    encrypt   decrypt   sign/s verify/s  encr./s  decr./s
+rsa  4096 bits 0.001225s 0.000018s 0.000018s 0.001346s    816.5  54806.1  54470.7    743.0
+                               keygen    encaps    decaps keygens/s  encaps/s  decaps/s
+                    rsa4096 0.188603s 0.000028s 0.001535s       5.3   35669.3     651.4
+                               keygen     signs    verify keygens/s    sign/s  verify/s
+                    rsa4096 0.213402s 0.001427s 0.000021s       4.7     700.9   47363.3
+
+#####
+openssl_baseline - Run 4
+2026-05-02 09:27:42
+#####
+Forked child 0
+Forked child 1
+Forked child 2
++DTP:4096:private:rsa sign:30
++DTP:4096:private:rsa sign:30
++DTP:4096:private:rsa sign:30
++DTP:4096:private:rsa sign:30
++R1:6068:4096:30.01
++DTP:4096:public:rsa verify:30
++R1:5830:4096:30.01
++DTP:4096:public:rsa verify:30
++R1:5943:4096:30.00
++DTP:4096:public:rsa verify:30
++R1:5834:4096:30.01
++DTP:4096:public:rsa verify:30
++R2:412243:4096:30.00
++R2:409768:4096:30.00
++DTP:4096:public:rsa encrypt:30
++DTP:4096:public:rsa encrypt:30
++R2:410785:4096:30.00
++DTP:4096:public:rsa encrypt:30
++R2:406143:4096:30.00
++DTP:4096:public:rsa encrypt:30
++R3:389523:4096:30.00
++R3:369412:4096:30.00
++DTP:4096:private:rsa decrypt:30
++R3:374751:4096:30.00
++DTP:4096:private:rsa decrypt:30
++R3:382547:4096:30.00
++DTP:4096:private:rsa decrypt:30
++DTP:4096:private:rsa decrypt:30
++R4:6294:4096:30.00
++R4:6263:4096:30.00
++R4:6221:4096:30.00
++R4:6285:4096:30.01
++DTP:rsa4096:keygen:30
++DTP:rsa4096:keygen:30
++DTP:rsa4096:keygen:30
++DTP:rsa4096:keygen:30
++R15:42:rsa4096:30.04
++DTP:rsa4096:encaps:30
++R15:47:rsa4096:30.45
++DTP:rsa4096:encaps:30
++R15:42:rsa4096:30.12
++DTP:rsa4096:encaps:30
++R15:44:rsa4096:31.18
++DTP:rsa4096:encaps:30
++R16:206487:rsa4096:30.00
++DTP:rsa4096:decaps:30
++R16:218381:rsa4096:30.00
++DTP:rsa4096:decaps:30
++R16:244922:rsa4096:30.00
++DTP:rsa4096:decaps:30
++R16:243555:rsa4096:30.00
++DTP:rsa4096:decaps:30
++R17:5914:rsa4096:30.00
++R17:5615:rsa4096:30.00
++R17:5520:rsa4096:30.00
++DTP:rsa4096:keygen:30
++DTP:rsa4096:keygen:30
++DTP:rsa4096:keygen:30
++R17:5831:rsa4096:30.01
++DTP:rsa4096:keygen:30
++R18:60:rsa4096:30.08
++DTP:rsa4096:signs:30
++R18:56:rsa4096:30.79
++DTP:rsa4096:signs:30
++R18:57:rsa4096:31.32
++DTP:rsa4096:signs:30
++R18:51:rsa4096:31.93
++DTP:rsa4096:signs:30
++R19:6172:rsa4096:30.00
++DTP:rsa4096:verify:30
++R19:6355:rsa4096:30.00
++DTP:rsa4096:verify:30
++R19:6464:rsa4096:30.01
++DTP:rsa4096:verify:30
++R19:6079:rsa4096:30.00
++DTP:rsa4096:verify:30
++R20:426046:rsa4096:30.00
++R20:422176:rsa4096:30.00
++R20:429091:rsa4096:30.00
++R20:416776:rsa4096:30.00
+Forked child 3
+Got: +F2:4:4096:198.100000:13692.833333:12491.700000:207.366667 from 0
+Got: +F8:4:1.394422:8164.066667:184.000000 from 0
+Got: +F9:4:1.597244:202.633333:13892.533333 from 0
+Got: +F2:4:4096:194.268577:13658.933333:12313.733333:208.766667 from 1
+Got: +F8:4:1.411161:8118.500000:194.301899 from 1
+Got: +F9:4:1.818772:211.833333:14072.533333 from 1
+Got: +F2:4:4096:202.199267:13741.433333:12984.100000:209.800000 from 2
+Got: +F8:4:1.543514:7279.366667:187.166667 from 2
+Got: +F9:4:1.994681:205.733333:14201.533333 from 2
+Got: +F2:4:4096:194.401866:13538.100000:12751.566667:209.430190 from 3
+Got: +F8:4:1.398136:6882.900000:197.133333 from 3
+Got: +F9:4:1.819923:215.394868:14303.033333 from 3
+version: 4.0.0
+built on: Sat May  2 06:50:45 2026 UTC
+options: bn(64,64)
+compiler: gcc -fPIC -pthread -m64 -Wa,--noexecstack -Wall -O3 -DL_ENDIAN -DOPENSSL_PIC -DNDEBUG
+CPUINFO: OPENSSL_ia32cap=0xfffab2234f8bffff:0x0000001c009c47ab:0x00000000bc000400:0x0000000000000000:0x0000000000000000
+                   sign    verify    encrypt   decrypt   sign/s verify/s  encr./s  decr./s
+rsa  4096 bits 0.001267s 0.000018s 0.000020s 0.001197s    789.0  54631.3  50541.1    835.4
+                               keygen    encaps    decaps keygens/s  encaps/s  decaps/s
+                    rsa4096 0.173997s 0.000033s 0.001311s       5.7   30444.8     762.6
+                               keygen     signs    verify keygens/s    sign/s  verify/s
+                    rsa4096 0.138301s 0.001197s 0.000018s       7.2     835.6   56469.6
+
+#####
+openssl_baseline - Run 5
+2026-05-02 09:32:50
+#####
+Forked child 0
+Forked child 1
+Forked child 2
++DTP:4096:private:rsa sign:30
++DTP:4096:private:rsa sign:30
++DTP:4096:private:rsa sign:30
++DTP:4096:private:rsa sign:30
++R1:6481:4096:30.00
++DTP:4096:public:rsa verify:30
++R1:6594:4096:30.00
++DTP:4096:public:rsa verify:30
++R1:6428:4096:30.00
++DTP:4096:public:rsa verify:30
++R1:6527:4096:30.00
++DTP:4096:public:rsa verify:30
++R2:430544:4096:30.00
++DTP:4096:public:rsa encrypt:30
++R2:421559:4096:30.00
++DTP:4096:public:rsa encrypt:30
++R2:423412:4096:30.00
++DTP:4096:public:rsa encrypt:30
++R2:419651:4096:30.00
++DTP:4096:public:rsa encrypt:30
++R3:399503:4096:30.00
++R3:408594:4096:30.00
++R3:405288:4096:30.00
++R3:412990:4096:30.00
++DTP:4096:private:rsa decrypt:30
++DTP:4096:private:rsa decrypt:30
++DTP:4096:private:rsa decrypt:30
++DTP:4096:private:rsa decrypt:30
++R4:6432:4096:30.00
++R4:6504:4096:30.01
++R4:6514:4096:30.00
++R4:6413:4096:30.00
++DTP:rsa4096:keygen:30
++DTP:rsa4096:keygen:30
++DTP:rsa4096:keygen:30
++DTP:rsa4096:keygen:30
++R15:55:rsa4096:30.46
++DTP:rsa4096:encaps:30
++R15:52:rsa4096:30.60
++DTP:rsa4096:encaps:30
++R15:62:rsa4096:30.86
++DTP:rsa4096:encaps:30
++R15:55:rsa4096:30.23
++DTP:rsa4096:encaps:30
++R16:388944:rsa4096:30.00
++DTP:rsa4096:decaps:30
++R16:396422:rsa4096:30.00
++DTP:rsa4096:decaps:30
++R16:388584:rsa4096:30.00
++DTP:rsa4096:decaps:30
++R16:389292:rsa4096:30.00
++DTP:rsa4096:decaps:30
++R17:6273:rsa4096:30.00
++R17:6601:rsa4096:30.00
++R17:6280:rsa4096:30.00
++DTP:rsa4096:keygen:30
++R17:6632:rsa4096:30.00
++DTP:rsa4096:keygen:30
++DTP:rsa4096:keygen:30
++DTP:rsa4096:keygen:30
++R18:59:rsa4096:30.06
++DTP:rsa4096:signs:30
++R18:55:rsa4096:30.53
++DTP:rsa4096:signs:30
++R18:48:rsa4096:30.20
++DTP:rsa4096:signs:30
++R18:55:rsa4096:30.69
++DTP:rsa4096:signs:30
++R19:6560:rsa4096:30.00
++DTP:rsa4096:verify:30
++R19:6114:rsa4096:30.00
++DTP:rsa4096:verify:30
++R19:6413:rsa4096:30.01
++DTP:rsa4096:verify:30
++R19:6333:rsa4096:30.00
++DTP:rsa4096:verify:30
++R20:405324:rsa4096:30.00
++R20:407768:rsa4096:30.00
++R20:404625:rsa4096:30.00
++R20:418603:rsa4096:30.00
+Forked child 3
+Got: +F2:4:4096:214.266667:14113.733333:13509.600000:216.727757 from 0
+Got: +F8:4:1.805647:12964.800000:209.100000 from 0
+Got: +F9:4:1.962741:218.666667:13510.800000 from 0
+Got: +F2:4:4096:219.800000:14051.966667:13619.800000:217.133333 from 1
+Got: +F8:4:1.819385:12976.400000:221.066667 from 1
+Got: +F9:4:1.589404:213.695435:13487.500000 from 1
+Got: +F2:4:4096:217.566667:13988.366667:13766.333333:213.766667 from 2
+Got: +F8:4:2.009073:12952.800000:209.333333 from 2
+Got: +F9:4:1.792115:211.100000:13953.433333 from 2
+Got: +F2:4:4096:216.033333:14351.466667:13316.766667:214.400000 from 3
+Got: +F8:4:1.699346:13214.066667:220.033333 from 3
+Got: +F9:4:1.801507:203.800000:13592.266667 from 3
+version: 4.0.0
+built on: Sat May  2 06:50:45 2026 UTC
+options: bn(64,64)
+compiler: gcc -fPIC -pthread -m64 -Wa,--noexecstack -Wall -O3 -DL_ENDIAN -DOPENSSL_PIC -DNDEBUG
+CPUINFO: OPENSSL_ia32cap=0xfffab2234f8bffff:0x0000001c009c47ab:0x00000000bc000400:0x0000000000000000:0x0000000000000000
+                   sign    verify    encrypt   decrypt   sign/s verify/s  encr./s  decr./s
+rsa  4096 bits 0.001153s 0.000018s 0.000018s 0.001160s    867.7  56505.5  54212.5    862.0
+                               keygen    encaps    decaps keygens/s  encaps/s  decaps/s
+                    rsa4096 0.136361s 0.000019s 0.001163s       7.3   52108.1     859.5
+                               keygen     signs    verify keygens/s    sign/s  verify/s
+                    rsa4096 0.139943s 0.001180s 0.000018s       7.1     847.3   54544.0
+
+#####
+openssl_baseline - Run 6
+2026-05-02 09:37:56
+#####
+Forked child 0
+Forked child 1
+Forked child 2
++DTP:4096:private:rsa sign:30
++DTP:4096:private:rsa sign:30
++DTP:4096:private:rsa sign:30
++DTP:4096:private:rsa sign:30
++R1:6719:4096:30.00
++DTP:4096:public:rsa verify:30
++R1:6745:4096:30.00
++DTP:4096:public:rsa verify:30
++R1:6835:4096:30.00
++R1:6745:4096:30.00
++DTP:4096:public:rsa verify:30
++DTP:4096:public:rsa verify:30
++R2:406282:4096:30.00
++DTP:4096:public:rsa encrypt:30
++R2:408785:4096:30.00
++DTP:4096:public:rsa encrypt:30
++R2:412517:4096:30.00
++R2:412263:4096:30.00
++DTP:4096:public:rsa encrypt:30
++DTP:4096:public:rsa encrypt:30
++R3:410772:4096:30.00
++R3:416118:4096:30.00
++DTP:4096:private:rsa decrypt:30
++DTP:4096:private:rsa decrypt:30
++R3:411338:4096:30.00
++R3:404636:4096:30.00
++DTP:4096:private:rsa decrypt:30
++DTP:4096:private:rsa decrypt:30
++R4:6296:4096:30.00
++R4:6300:4096:30.00
++R4:6285:4096:30.01
++R4:6335:4096:30.01
++DTP:rsa4096:keygen:30
++DTP:rsa4096:keygen:30
++DTP:rsa4096:keygen:30
++DTP:rsa4096:keygen:30
++R15:55:rsa4096:30.05
++DTP:rsa4096:encaps:30
++R15:47:rsa4096:30.33
++DTP:rsa4096:encaps:30
++R15:50:rsa4096:30.50
++DTP:rsa4096:encaps:30
++R15:55:rsa4096:30.54
++DTP:rsa4096:encaps:30
++R16:404231:rsa4096:30.00
++DTP:rsa4096:decaps:30
++R16:387051:rsa4096:30.00
++DTP:rsa4096:decaps:30
++R16:392670:rsa4096:30.00
++DTP:rsa4096:decaps:30
++R16:395036:rsa4096:30.00
++DTP:rsa4096:decaps:30
++R17:6492:rsa4096:30.00
++R17:6408:rsa4096:30.00
++R17:6248:rsa4096:30.00
++DTP:rsa4096:keygen:30
++R17:6494:rsa4096:30.00
++DTP:rsa4096:keygen:30
++DTP:rsa4096:keygen:30
++DTP:rsa4096:keygen:30
++R18:54:rsa4096:30.16
++DTP:rsa4096:signs:30
++R18:48:rsa4096:30.34
++DTP:rsa4096:signs:30
++R18:46:rsa4096:31.03
++DTP:rsa4096:signs:30
++R18:67:rsa4096:31.04
++DTP:rsa4096:signs:30
++R19:6348:rsa4096:30.00
++DTP:rsa4096:verify:30
++R19:6324:rsa4096:30.00
++DTP:rsa4096:verify:30
++R19:6283:rsa4096:30.00
++DTP:rsa4096:verify:30
++R19:6023:rsa4096:30.00
++DTP:rsa4096:verify:30
++R20:421270:rsa4096:30.00
++R20:426383:rsa4096:30.00
++R20:420638:rsa4096:30.00
++R20:427210:rsa4096:30.00
+Forked child 3
+Got: +F2:4:4096:224.833333:13626.166667:13870.600000:209.866667 from 0
+Got: +F8:4:1.830283:13474.366667:216.400000 from 0
+Got: +F9:4:1.790451:211.600000:14042.333333 from 0
+Got: +F2:4:4096:227.833333:13742.100000:13487.866667:209.430190 from 1
+Got: +F8:4:1.549621:12901.700000:213.600000 from 1
+Got: +F9:4:1.582070:210.800000:14212.766667 from 1
+Got: +F2:4:4096:223.966667:13542.733333:13692.400000:210.000000 from 2
+Got: +F8:4:1.639344:13089.000000:208.266667 from 2
+Got: +F9:4:1.482436:209.433333:14021.266667 from 2
+Got: +F2:4:4096:224.833333:13750.566667:13711.266667:211.096301 from 3
+Got: +F8:4:1.800917:13167.866667:216.466667 from 3
+Got: +F9:4:2.158505:200.766667:14240.333333 from 3
+version: 4.0.0
+built on: Sat May  2 06:50:45 2026 UTC
+options: bn(64,64)
+compiler: gcc -fPIC -pthread -m64 -Wa,--noexecstack -Wall -O3 -DL_ENDIAN -DOPENSSL_PIC -DNDEBUG
+CPUINFO: OPENSSL_ia32cap=0xfffab2234f8bffff:0x0000001c009c47ab:0x00000000bc000400:0x0000000000000000:0x0000000000000000
+                   sign    verify    encrypt   decrypt   sign/s verify/s  encr./s  decr./s
+rsa  4096 bits 0.001109s 0.000018s 0.000018s 0.001190s    901.5  54661.6  54762.1    840.4
+                               keygen    encaps    decaps keygens/s  encaps/s  decaps/s
+                    rsa4096 0.146624s 0.000019s 0.001170s       6.8   52632.9     854.7
+                               keygen     signs    verify keygens/s    sign/s  verify/s
+                    rsa4096 0.142583s 0.001201s 0.000018s       7.0     832.6   56516.7
+
+#####
+openssl_baseline - Run 7
+2026-05-02 09:43:05
+#####
+Forked child 0
+Forked child 1
+Forked child 2
++DTP:4096:private:rsa sign:30
++DTP:4096:private:rsa sign:30
++DTP:4096:private:rsa sign:30
++DTP:4096:private:rsa sign:30
++R1:6240:4096:30.01
++DTP:4096:public:rsa verify:30
++R1:6192:4096:30.01
++DTP:4096:public:rsa verify:30
++R1:6247:4096:30.00
++DTP:4096:public:rsa verify:30
++R1:6310:4096:30.00
++DTP:4096:public:rsa verify:30
++R2:420776:4096:30.00
++DTP:4096:public:rsa encrypt:30
++R2:417236:4096:30.00
++DTP:4096:public:rsa encrypt:30
++R2:415951:4096:30.00
++DTP:4096:public:rsa encrypt:30
++R2:421976:4096:30.00
++DTP:4096:public:rsa encrypt:30
++R3:397525:4096:30.00
++R3:403831:4096:30.00
++DTP:4096:private:rsa decrypt:30
++DTP:4096:private:rsa decrypt:30
++R3:395626:4096:30.00
++R3:397911:4096:30.00
++DTP:4096:private:rsa decrypt:30
++DTP:4096:private:rsa decrypt:30
++R4:6201:4096:30.00
++R4:6417:4096:30.00
++R4:6252:4096:30.00
++R4:6136:4096:30.00
++DTP:rsa4096:keygen:30
++DTP:rsa4096:keygen:30
++DTP:rsa4096:keygen:30
++DTP:rsa4096:keygen:30
++R15:47:rsa4096:30.23
++DTP:rsa4096:encaps:30
++R15:49:rsa4096:30.21
++DTP:rsa4096:encaps:30
++R15:52:rsa4096:30.71
++DTP:rsa4096:encaps:30
++R15:52:rsa4096:30.39
++DTP:rsa4096:encaps:30
++R16:407798:rsa4096:30.00
++DTP:rsa4096:decaps:30
++R16:386475:rsa4096:30.00
++DTP:rsa4096:decaps:30
++R16:399077:rsa4096:30.00
++DTP:rsa4096:decaps:30
++R16:399346:rsa4096:30.00
++DTP:rsa4096:decaps:30
++R17:6584:rsa4096:30.01
++R17:6363:rsa4096:30.00
++R17:6192:rsa4096:30.01
++DTP:rsa4096:keygen:30
++DTP:rsa4096:keygen:30
++R17:6465:rsa4096:30.01
++DTP:rsa4096:keygen:30
++DTP:rsa4096:keygen:30
++R18:56:rsa4096:30.56
++DTP:rsa4096:signs:30
++R18:63:rsa4096:30.72
++DTP:rsa4096:signs:30
++R18:46:rsa4096:30.70
++DTP:rsa4096:signs:30
++R18:55:rsa4096:31.39
++DTP:rsa4096:signs:30
++R19:6647:rsa4096:30.00
++DTP:rsa4096:verify:30
++R19:6542:rsa4096:30.01
++DTP:rsa4096:verify:30
++R19:6598:rsa4096:30.00
++DTP:rsa4096:verify:30
++R19:6180:rsa4096:30.00
++DTP:rsa4096:verify:30
++R20:407602:rsa4096:30.00
++R20:420345:rsa4096:30.00
++R20:417958:rsa4096:30.00
++R20:403268:rsa4096:30.00
+Forked child 3
+Got: +F2:4:4096:206.331223:13907.866667:13461.033333:213.900000 from 0
+Got: +F8:4:1.693260:13302.566667:206.331223 from 0
+Got: +F9:4:1.498371:219.933333:13931.933333 from 0
+Got: +F2:4:4096:208.233333:13865.033333:13187.533333:204.533333 from 1
+Got: +F8:4:1.621979:12882.500000:212.100000 from 1
+Got: +F9:4:1.832461:221.566667:13586.733333 from 1
+Got: +F2:4:4096:210.333333:14065.866667:13263.700000:208.400000 from 2
+Got: +F8:4:1.554747:13593.266667:219.393535 from 2
+Got: +F9:4:2.050781:217.994002:14011.500000 from 2
+Got: +F2:4:4096:207.930690:14025.866667:13250.833333:206.700000 from 3
+Got: +F8:4:1.711089:13311.533333:215.428191 from 3
+Got: +F9:4:1.752150:206.000000:13442.266667 from 3
+version: 4.0.0
+built on: Sat May  2 06:50:45 2026 UTC
+options: bn(64,64)
+compiler: gcc -fPIC -pthread -m64 -Wa,--noexecstack -Wall -O3 -DL_ENDIAN -DOPENSSL_PIC -DNDEBUG
+CPUINFO: OPENSSL_ia32cap=0xfffab2234f8bffff:0x0000001c009c47ab:0x00000000bc000400:0x0000000000000000:0x0000000000000000
+                   sign    verify    encrypt   decrypt   sign/s verify/s  encr./s  decr./s
+rsa  4096 bits 0.001201s 0.000018s 0.000019s 0.001200s    832.8  55864.6  53163.1    833.5
+                               keygen    encaps    decaps keygens/s  encaps/s  decaps/s
+                    rsa4096 0.151951s 0.000019s 0.001172s       6.6   53089.9     853.3
+                               keygen     signs    verify keygens/s    sign/s  verify/s
+                    rsa4096 0.140178s 0.001155s 0.000018s       7.1     865.5   54972.4
+
+#####
+openssl_baseline - Run 8
+2026-05-02 09:48:11
+#####
+Forked child 0
+Forked child 1
+Forked child 2
++DTP:4096:private:rsa sign:30
++DTP:4096:private:rsa sign:30
++DTP:4096:private:rsa sign:30
++DTP:4096:private:rsa sign:30
++R1:6640:4096:30.00
++R1:6780:4096:30.00
++DTP:4096:public:rsa verify:30
++DTP:4096:public:rsa verify:30
++R1:6710:4096:30.00
++DTP:4096:public:rsa verify:30
++R1:6811:4096:30.01
++DTP:4096:public:rsa verify:30
++R2:404988:4096:30.00
++DTP:4096:public:rsa encrypt:30
++R2:413913:4096:30.00
++DTP:4096:public:rsa encrypt:30
++R2:405319:4096:30.00
++DTP:4096:public:rsa encrypt:30
++R2:409044:4096:30.00
++DTP:4096:public:rsa encrypt:30
++R3:412053:4096:30.00
++R3:407576:4096:30.00
++R3:405511:4096:30.00
++DTP:4096:private:rsa decrypt:30
++DTP:4096:private:rsa decrypt:30
++DTP:4096:private:rsa decrypt:30
++R3:415979:4096:30.00
++DTP:4096:private:rsa decrypt:30
++R4:6284:4096:30.00
++R4:6223:4096:30.01
++R4:6189:4096:30.01
++R4:6260:4096:30.00
++DTP:rsa4096:keygen:30
++DTP:rsa4096:keygen:30
++DTP:rsa4096:keygen:30
++DTP:rsa4096:keygen:30
++R15:44:rsa4096:30.14
++DTP:rsa4096:encaps:30
++R15:51:rsa4096:30.39
++DTP:rsa4096:encaps:30
++R15:51:rsa4096:30.50
++DTP:rsa4096:encaps:30
++R15:63:rsa4096:30.13
++DTP:rsa4096:encaps:30
++R16:392525:rsa4096:30.00
++DTP:rsa4096:decaps:30
++R16:391859:rsa4096:30.00
++DTP:rsa4096:decaps:30
++R16:396728:rsa4096:30.00
++DTP:rsa4096:decaps:30
++R16:371631:rsa4096:30.00
++DTP:rsa4096:decaps:30
++R17:6560:rsa4096:30.01
++DTP:rsa4096:keygen:30
++R17:6370:rsa4096:30.00
++DTP:rsa4096:keygen:30
++R17:6151:rsa4096:30.00
++DTP:rsa4096:keygen:30
++R17:6428:rsa4096:30.01
++DTP:rsa4096:keygen:30
++R18:45:rsa4096:30.46
++DTP:rsa4096:signs:30
++R18:52:rsa4096:30.46
++DTP:rsa4096:signs:30
++R18:55:rsa4096:30.54
++DTP:rsa4096:signs:30
++R18:48:rsa4096:30.20
++DTP:rsa4096:signs:30
++R19:6533:rsa4096:30.00
++DTP:rsa4096:verify:30
++R19:6411:rsa4096:30.00
++DTP:rsa4096:verify:30
++R19:6595:rsa4096:30.01
++DTP:rsa4096:verify:30
++R19:6517:rsa4096:30.00
++DTP:rsa4096:verify:30
++R20:413940:rsa4096:30.00
++R20:419908:rsa4096:30.00
++R20:422392:rsa4096:30.00
++R20:424509:rsa4096:30.00
+Forked child 3
+Got: +F2:4:4096:223.666667:13510.633333:13517.033333:207.364212 from 0
+Got: +F8:4:1.459854:13084.166667:218.593802 from 0
+Got: +F9:4:1.477347:217.766667:13798.000000 from 0
+Got: +F2:4:4096:226.957681:13634.800000:13865.966667:208.666667 from 1
+Got: +F8:4:1.678184:13061.966667:212.333333 from 1
+Got: +F9:4:1.707157:213.700000:13996.933333 from 1
+Got: +F2:4:4096:226.000000:13499.600000:13735.100000:206.231256 from 2
+Got: +F8:4:2.090939:12387.700000:214.195268 from 2
+Got: +F9:4:1.589404:217.233333:14150.300000 from 2
+Got: +F2:4:4096:221.333333:13797.100000:13585.866667:209.466667 from 3
+Got: +F8:4:1.672131:13224.266667:205.033333 from 3
+Got: +F9:4:1.800917:219.760080:14079.733333 from 3
+version: 4.0.0
+built on: Sat May  2 06:50:45 2026 UTC
+options: bn(64,64)
+compiler: gcc -fPIC -pthread -m64 -Wa,--noexecstack -Wall -O3 -DL_ENDIAN -DOPENSSL_PIC -DNDEBUG
+CPUINFO: OPENSSL_ia32cap=0xfffab2234f8bffff:0x0000001c009c47ab:0x00000000bc000400:0x0000000000000000:0x0000000000000000
+                   sign    verify    encrypt   decrypt   sign/s verify/s  encr./s  decr./s
+rsa  4096 bits 0.001114s 0.000018s 0.000018s 0.001202s    898.0  54442.1  54704.0    831.7
+                               keygen    encaps    decaps keygens/s  encaps/s  decaps/s
+                    rsa4096 0.144904s 0.000019s 0.001176s       6.9   51758.1     850.2
+                               keygen     signs    verify keygens/s    sign/s  verify/s
+                    rsa4096 0.152095s 0.001151s 0.000018s       6.6     868.5   56025.0
+
+#####
+openssl_baseline - Run 9
+2026-05-02 09:53:17
+#####
+Forked child 0
+Forked child 1
+Forked child 2
++DTP:4096:private:rsa sign:30
++DTP:4096:private:rsa sign:30
++DTP:4096:private:rsa sign:30
++DTP:4096:private:rsa sign:30
++R1:6569:4096:30.00
++DTP:4096:public:rsa verify:30
++R1:6424:4096:30.00
++DTP:4096:public:rsa verify:30
++R1:6436:4096:30.00
++DTP:4096:public:rsa verify:30
++R1:6452:4096:30.01
++DTP:4096:public:rsa verify:30
++R2:427635:4096:30.00
++DTP:4096:public:rsa encrypt:30
++R2:421133:4096:30.00
++DTP:4096:public:rsa encrypt:30
++R2:421749:4096:30.01
++DTP:4096:public:rsa encrypt:30
++R2:423011:4096:30.00
++DTP:4096:public:rsa encrypt:30
++R3:395937:4096:30.00
++R3:395135:4096:30.00
++R3:399729:4096:30.01
++R3:380252:4096:30.00
++DTP:4096:private:rsa decrypt:30
++DTP:4096:private:rsa decrypt:30
++DTP:4096:private:rsa decrypt:30
++DTP:4096:private:rsa decrypt:30
++R4:6516:4096:30.00
++R4:6402:4096:30.00
++R4:6546:4096:30.00
++R4:6523:4096:30.00
++DTP:rsa4096:keygen:30
++DTP:rsa4096:keygen:30
++DTP:rsa4096:keygen:30
++DTP:rsa4096:keygen:30
++R15:45:rsa4096:30.25
++DTP:rsa4096:encaps:30
++R15:46:rsa4096:30.77
++DTP:rsa4096:encaps:30
++R15:52:rsa4096:30.26
++DTP:rsa4096:encaps:30
++R15:47:rsa4096:30.97
++DTP:rsa4096:encaps:30
++R16:400452:rsa4096:30.00
++DTP:rsa4096:decaps:30
++R16:398916:rsa4096:30.00
++DTP:rsa4096:decaps:30
++R16:402722:rsa4096:30.00
++DTP:rsa4096:decaps:30
++R16:401603:rsa4096:30.00
++DTP:rsa4096:decaps:30
++R17:6310:rsa4096:30.00
++R17:6310:rsa4096:30.01
++DTP:rsa4096:keygen:30
++R17:6362:rsa4096:30.00
++DTP:rsa4096:keygen:30
++R17:6348:rsa4096:30.00
++DTP:rsa4096:keygen:30
++DTP:rsa4096:keygen:30
++R18:46:rsa4096:30.34
++DTP:rsa4096:signs:30
++R18:57:rsa4096:30.06
++DTP:rsa4096:signs:30
++R18:49:rsa4096:30.79
++DTP:rsa4096:signs:30
++R18:55:rsa4096:30.64
++DTP:rsa4096:signs:30
++R19:6270:rsa4096:30.00
++DTP:rsa4096:verify:30
++R19:6388:rsa4096:30.00
++DTP:rsa4096:verify:30
++R19:6286:rsa4096:30.00
++DTP:rsa4096:verify:30
++R19:6365:rsa4096:30.00
++DTP:rsa4096:verify:30
++R20:415658:rsa4096:30.00
++R20:420555:rsa4096:30.00
++R20:421466:rsa4096:30.00
++R20:422780:rsa4096:30.00
+Forked child 3
+Got: +F2:4:4096:214.995002:14100.366667:12675.066667:213.400000 from 0
+Got: +F8:4:1.487603:13348.400000:210.333333 from 0
+Got: +F9:4:1.591426:209.533333:14048.866667 from 0
+Got: +F2:4:4096:214.533333:14053.615462:13171.166667:217.433333 from 1
+Got: +F8:4:1.494963:13297.200000:210.263246 from 1
+Got: +F9:4:1.516150:209.000000:13855.266667 from 1
+Got: +F2:4:4096:214.133333:14037.766667:13197.900000:217.200000 from 2
+Got: +F8:4:1.718440:13424.066667:212.066667 from 2
+Got: +F9:4:1.896208:212.933333:14018.500000 from 2
+Got: +F2:4:4096:218.966667:14254.500000:13319.860047:218.200000 from 3
+Got: +F8:4:1.517598:13386.766667:211.600000 from 3
+Got: +F9:4:1.795039:212.166667:14092.666667 from 3
+version: 4.0.0
+built on: Sat May  2 06:50:45 2026 UTC
+options: bn(64,64)
+compiler: gcc -fPIC -pthread -m64 -Wa,--noexecstack -Wall -O3 -DL_ENDIAN -DOPENSSL_PIC -DNDEBUG
+CPUINFO: OPENSSL_ia32cap=0xfffab2234f8bffff:0x0000001c009c47ab:0x00000000bc000400:0x0000000000000000:0x0000000000000000
+                   sign    verify    encrypt   decrypt   sign/s verify/s  encr./s  decr./s
+rsa  4096 bits 0.001159s 0.000018s 0.000019s 0.001154s    862.6  56446.2  52364.0    866.2
+                               keygen    encaps    decaps keygens/s  encaps/s  decaps/s
+                    rsa4096 0.160808s 0.000019s 0.001184s       6.2   53456.4     844.3
+                               keygen     signs    verify keygens/s    sign/s  verify/s
+                    rsa4096 0.147084s 0.001185s 0.000018s       6.8     843.6   56015.3
+

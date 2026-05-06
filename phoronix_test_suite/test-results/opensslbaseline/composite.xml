@@ -1,0 +1,164 @@
+<?xml version="1.0"?>
+<!--Phoronix Test Suite v10.8.4-->
+<PhoronixTestSuite>
+  <Generated>
+    <Title>openssl_baseline</Title>
+    <LastModified>2026-05-02 12:11:47</LastModified>
+    <TestClient>Phoronix Test Suite v10.8.4</TestClient>
+    <Description>openssl_baseline_all</Description>
+  </Generated>
+  <System>
+    <Identifier>openssl_baseline</Identifier>
+    <Hardware>Processor: 4 x Intel Core i5-10300H (4 Cores), Motherboard: QEMU Standard PC (Q35 + ICH9 2009) (1.16.3-debian-1.16.3-2 BIOS), Chipset: Intel 82G33/G31/P35/P31 + ICH9, Memory: 8GB, Disk: 34GB, Graphics: llvmpipe, Audio: QEMU Generic, Network: Red Hat Virtio device</Hardware>
+    <Software>OS: Ubuntu 22.04, Kernel: 6.8.0-107-generic (x86_64), Desktop: GNOME Shell 42.9, Display Server: X Server 1.21.1.4, OpenGL: 4.5 Mesa 23.2.1-1ubuntu3.1~22.04.2 (LLVM 15.0.7 256 bits), Vulkan: 1.3.255, Compiler: GCC 12.3.0, File-System: ext4, Screen Resolution: 1920x1080, System Layer: KVM</Software>
+    <User>saraj</User>
+    <TimeStamp>2026-05-02 08:48:30</TimeStamp>
+    <TestClientVersion>10.8.4</TestClientVersion>
+    <Notes></Notes>
+    <JSON>{"compiler-configuration":"--build=x86_64-linux-gnu --disable-vtable-verify --disable-werror --enable-cet --enable-checking=release --enable-clocale=gnu --enable-default-pie --enable-gnu-unique-object --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2 --enable-libphobos-checking=release --enable-libstdcxx-debug --enable-libstdcxx-time=yes --enable-multiarch --enable-multilib --enable-nls --enable-objc-gc=auto --enable-offload-defaulted --enable-offload-targets=nvptx-none=\/build\/gcc-12-YswQCa\/gcc-12-12.3.0\/debian\/tmp-nvptx\/usr,amdgcn-amdhsa=\/build\/gcc-12-YswQCa\/gcc-12-12.3.0\/debian\/tmp-gcn\/usr --enable-plugin --enable-shared --enable-threads=posix --host=x86_64-linux-gnu --program-prefix=x86_64-linux-gnu- --target=x86_64-linux-gnu --with-abi=m64 --with-arch-32=i686 --with-default-libstdcxx-abi=new --with-gcc-major-version-only --with-multilib-list=m32,m64,mx32 --with-target-system-zlib=auto --with-tune=generic --without-cuda-driver -v","cpu-microcode":"0x100","kernel-extra-details":"Transparent Huge Pages: madvise","security":"gather_data_sampling: Unknown: Dependent on hypervisor status + indirect_target_selection: Vulnerable + itlb_multihit: Not affected + l1tf: Not affected + mds: Not affected + meltdown: Not affected + mmio_stale_data: Mitigation of Clear buffers; SMT Host state unknown + reg_file_data_sampling: Not affected + retbleed: Mitigation of Enhanced IBRS + spec_rstack_overflow: Not affected + spec_store_bypass: Mitigation of SSB disabled via prctl + spectre_v1: Mitigation of usercopy\/swapgs barriers and __user pointer sanitization + spectre_v2: Mitigation of Enhanced \/ Automatic IBRS; IBPB: conditional; PBRSB-eIBRS: SW sequence; BHI: SW loop KVM: SW loop + srbds: Unknown: Dependent on hypervisor status + tsa: Not affected + tsx_async_abort: Not affected + vmscape: Not affected"}</JSON>
+  </System>
+  <Result>
+    <Identifier>pts/openssl-4.0.0</Identifier>
+    <Title>OpenSSL</Title>
+    <AppVersion>4.0</AppVersion>
+    <Arguments>sha256</Arguments>
+    <Description>Algorithm: SHA256</Description>
+    <Scale>byte/s</Scale>
+    <Proportion>HIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>openssl_baseline</Identifier>
+        <Value>797392740</Value>
+        <RawString>813926940:788440570:789810710</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-pthread -m64 -O3 -lssl -lcrypto -ldl"},"test-run-times":"180.08:180.01:180.01"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+  <Result>
+    <Identifier>pts/openssl-4.0.0</Identifier>
+    <Title>OpenSSL</Title>
+    <AppVersion>4.0</AppVersion>
+    <Arguments>sha512</Arguments>
+    <Description>Algorithm: SHA512</Description>
+    <Scale>byte/s</Scale>
+    <Proportion>HIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>openssl_baseline</Identifier>
+        <Value>853190770</Value>
+        <RawString>860599710:835642440:863330160</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-pthread -m64 -O3 -lssl -lcrypto -ldl"},"test-run-times":"180.02:180.02:180.02"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+  <Result>
+    <Identifier>pts/openssl-4.0.0</Identifier>
+    <Title>OpenSSL</Title>
+    <AppVersion>4.0</AppVersion>
+    <Arguments>rsa4096</Arguments>
+    <Description>Algorithm: RSA4096</Description>
+    <Scale>sign/s</Scale>
+    <Proportion>HIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>openssl_baseline</Identifier>
+        <Value>774.7</Value>
+        <RawString>680.4:323.6:816.5:789:867.7:901.5:832.8:898:862.6</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-pthread -m64 -O3 -lssl -lcrypto -ldl"},"test-run-times":"304.77:304.04:304.35:302.95:303.34:302.42:304.72:302.49:303.83"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+  <Result>
+    <Identifier>pts/openssl-4.0.0</Identifier>
+    <Title>OpenSSL</Title>
+    <AppVersion>4.0</AppVersion>
+    <Arguments>rsa4096</Arguments>
+    <Description>Algorithm: RSA4096</Description>
+    <Scale>verify/s</Scale>
+    <Proportion>HIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>openssl_baseline</Identifier>
+        <Value>52067.3</Value>
+        <RawString>42879:38369.2:54806.1:54631.3:56505.5:54661.6:55864.6:54442.1:56446.2</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-pthread -m64 -O3 -lssl -lcrypto -ldl"},"test-run-times":"304.77:304.04:304.35:302.95:303.34:302.42:304.72:302.49:303.83"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+  <Result>
+    <Identifier>pts/openssl-4.0.0</Identifier>
+    <Title>OpenSSL</Title>
+    <AppVersion>4.0</AppVersion>
+    <Arguments>-evp chacha20</Arguments>
+    <Description>Algorithm: ChaCha20</Description>
+    <Scale>byte/s</Scale>
+    <Proportion>HIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>openssl_baseline</Identifier>
+        <Value>9477690868</Value>
+        <RawString>9728548860:10266357210:8986394080:9674097190:9759311460:8689776500:9221279740:8748187920:9529319420:9830258280:9700630800:9598128950</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-pthread -m64 -O3 -lssl -lcrypto -ldl"},"test-run-times":"180.03:180.02:180.01:180.02:180.01:180.01:180.01:180.01:180.01:180.01:180.01:180.01"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+  <Result>
+    <Identifier>pts/openssl-4.0.0</Identifier>
+    <Title>OpenSSL</Title>
+    <AppVersion>4.0</AppVersion>
+    <Arguments>-evp aes-128-gcm</Arguments>
+    <Description>Algorithm: AES-128-GCM</Description>
+    <Scale>byte/s</Scale>
+    <Proportion>HIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>openssl_baseline</Identifier>
+        <Value>13355827678</Value>
+        <RawString>12868860860:13924001660:12696767420:14306160910:12330885670:13630069690:12627599630:12543548070:13193068540:13896630000:14147728730:14104610950</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-pthread -m64 -O3 -lssl -lcrypto -ldl"},"test-run-times":"180.01:180.01:180.01:180.01:180.01:180.01:180.01:180.01:180.01:180.01:180.01:180.01"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+  <Result>
+    <Identifier>pts/openssl-4.0.0</Identifier>
+    <Title>OpenSSL</Title>
+    <AppVersion>4.0</AppVersion>
+    <Arguments>-evp aes-256-gcm</Arguments>
+    <Description>Algorithm: AES-256-GCM</Description>
+    <Scale>byte/s</Scale>
+    <Proportion>HIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>openssl_baseline</Identifier>
+        <Value>10609974478</Value>
+        <RawString>9473040930:11072031950:11382524040:9814330300:10481005640:11085220800:11259718590:9773362650:10921038370:10877657090:11398596200:9781167170</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-pthread -m64 -O3 -lssl -lcrypto -ldl"},"test-run-times":"180.01:180.01:180.01:180.01:180.01:180.01:180.01:180.01:180.01:180.01:180.01:180.01"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+  <Result>
+    <Identifier>pts/openssl-4.0.0</Identifier>
+    <Title>OpenSSL</Title>
+    <AppVersion>4.0</AppVersion>
+    <Arguments>-evp chacha20-poly1305</Arguments>
+    <Description>Algorithm: ChaCha20-Poly1305</Description>
+    <Scale>byte/s</Scale>
+    <Proportion>HIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>openssl_baseline</Identifier>
+        <Value>6371354457</Value>
+        <RawString>6864870060:6685684800:6412617860:6717219090:5849126500:5771896700:5860076200:6516446550:6664252350</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-pthread -m64 -O3 -lssl -lcrypto -ldl"},"test-run-times":"180.01:180.01:180.01:180.01:180.01:180.01:180.01:180.01:180.01"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+</PhoronixTestSuite>

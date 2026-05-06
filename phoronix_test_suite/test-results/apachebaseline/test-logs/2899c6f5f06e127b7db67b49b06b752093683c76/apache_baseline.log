@@ -1,0 +1,52 @@
+#####
+apache_baseline - Run 1
+2026-05-02 14:15:06
+#####
+Running 2m test @ http://127.0.0.1:8088/test.html
+  4 threads and 4 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency   375.84us  493.60us   8.36ms   88.39%
+    Req/Sec     4.18k   591.08     6.77k    68.69%
+  1498902 requests in 1.50m, 165.11GB read
+Requests/sec:  16648.70
+Transfer/sec:      1.83GB
+
+#####
+apache_baseline - Run 2
+2026-05-02 14:16:40
+#####
+Running 2m test @ http://127.0.0.1:8088/test.html
+  4 threads and 4 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency   389.68us  503.21us   8.64ms   88.36%
+    Req/Sec     3.96k   543.92     5.79k    69.19%
+  1418926 requests in 1.50m, 156.30GB read
+Requests/sec:  15760.91
+Transfer/sec:      1.74GB
+
+#####
+apache_baseline - Run 3
+2026-05-02 14:18:14
+#####
+Running 2m test @ http://127.0.0.1:8088/test.html
+  4 threads and 4 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency   389.94us  508.29us  10.81ms   88.34%
+    Req/Sec     4.00k   532.41     5.91k    69.86%
+  1432832 requests in 1.50m, 157.84GB read
+Requests/sec:  15914.94
+Transfer/sec:      1.75GB
+
+#####
+apache_baseline - Run 4
+2026-05-02 14:19:47
+#####
+Running 2m test @ http://127.0.0.1:8088/test.html
+  4 threads and 4 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency   392.22us  517.28us  11.74ms   88.37%
+    Req/Sec     4.02k   550.64     5.83k    70.36%
+  1438982 requests in 1.50m, 158.51GB read
+Requests/sec:  15983.17
+Transfer/sec:      1.76GB
+

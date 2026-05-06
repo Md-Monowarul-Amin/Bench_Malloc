@@ -1,0 +1,74 @@
+Module                  Size  Used by
+udp_diag               12288  0
+tcp_diag               12288  0
+inet_diag              28672  2 tcp_diag,udp_diag
+cpuid                  12288  0
+intel_rapl_msr         20480  0
+intel_rapl_common      40960  1 intel_rapl_msr
+intel_uncore_frequency_common    16384  0
+intel_pmc_core        118784  0
+intel_vsec             20480  1 intel_pmc_core
+pmt_telemetry          16384  1 intel_pmc_core
+pmt_class              12288  1 pmt_telemetry
+snd_hda_codec_generic   122880  1
+kvm_intel             491520  0
+snd_hda_intel          61440  6
+kvm                  1413120  1 kvm_intel
+irqbypass              12288  1 kvm
+snd_intel_dspcfg       36864  1 snd_hda_intel
+snd_intel_sdw_acpi     16384  1 snd_intel_dspcfg
+snd_hda_codec         204800  2 snd_hda_codec_generic,snd_hda_intel
+crct10dif_pclmul       12288  1
+polyval_clmulni        12288  0
+polyval_generic        12288  1 polyval_clmulni
+ghash_clmulni_intel    16384  0
+sha256_ssse3           32768  0
+snd_hda_core          139264  3 snd_hda_codec_generic,snd_hda_intel,snd_hda_codec
+binfmt_misc            24576  1
+sha1_ssse3             32768  0
+aesni_intel           356352  0
+snd_hwdep              20480  1 snd_hda_codec
+snd_pcm               192512  4 snd_hda_intel,snd_hda_codec,snd_hda_core
+crypto_simd            16384  1 aesni_intel
+cryptd                 24576  2 crypto_simd,ghash_clmulni_intel
+snd_seq_midi           24576  0
+snd_seq_midi_event     16384  1 snd_seq_midi
+nls_iso8859_1          12288  1
+snd_rawmidi            57344  1 snd_seq_midi
+rapl                   20480  0
+snd_seq               122880  2 snd_seq_midi,snd_seq_midi_event
+joydev                 32768  0
+snd_seq_device         16384  3 snd_seq,snd_seq_midi,snd_rawmidi
+input_leds             12288  0
+qxl                    86016  1
+snd_timer              49152  3 snd_seq,snd_pcm
+drm_ttm_helper         12288  1 qxl
+snd                   143360  19 snd_hda_codec_generic,snd_seq,snd_seq_device,snd_hwdep,snd_hda_intel,snd_hda_codec,snd_timer,snd_pcm,snd_rawmidi
+serio_raw              20480  0
+soundcore              16384  1 snd
+ttm                   110592  2 qxl,drm_ttm_helper
+mac_hid                12288  0
+qemu_fw_cfg            24576  0
+sch_fq_codel           24576  2
+msr                    12288  0
+parport_pc             53248  0
+ppdev                  24576  0
+lp                     28672  0
+parport                73728  3 parport_pc,lp,ppdev
+efi_pstore             12288  0
+ip_tables              32768  0
+x_tables               65536  1 ip_tables
+autofs4                57344  2
+hid_generic            12288  0
+usbhid                 77824  0
+hid                   180224  2 usbhid,hid_generic
+crc32_pclmul           12288  0
+psmouse               217088  0
+i2c_i801               36864  0
+virtio_rng             12288  0
+i2c_smbus              16384  1 i2c_i801
+ahci                   49152  0
+xhci_pci               24576  0
+libahci                53248  1 ahci
+lpc_ich                32768  0
+xhci_pci_renesas       20480  1 xhci_pci

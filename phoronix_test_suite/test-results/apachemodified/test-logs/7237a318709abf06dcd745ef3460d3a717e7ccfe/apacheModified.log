@@ -1,0 +1,42 @@
+#####
+apacheModified - Run 1
+2026-05-05 20:01:07
+#####
+Running 2m test @ http://127.0.0.1:8088/test.html
+  4 threads and 1000 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency   155.70ms  204.98ms   2.00s    83.81%
+    Req/Sec     3.08k   822.73     7.43k    70.33%
+  1102408 requests in 1.50m, 121.44GB read
+  Socket errors: connect 0, read 151160, write 0, timeout 236
+Requests/sec:  12235.36
+Transfer/sec:      1.35GB
+
+#####
+apacheModified - Run 2
+2026-05-05 20:02:43
+#####
+Running 2m test @ http://127.0.0.1:8088/test.html
+  4 threads and 1000 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency   159.10ms  210.66ms   1.22s    84.13%
+    Req/Sec     3.05k   784.65     6.76k    70.01%
+  1092960 requests in 1.50m, 120.40GB read
+  Socket errors: connect 0, read 148318, write 0, timeout 302
+Requests/sec:  12130.75
+Transfer/sec:      1.34GB
+
+#####
+apacheModified - Run 3
+2026-05-05 20:04:17
+#####
+Running 2m test @ http://127.0.0.1:8088/test.html
+  4 threads and 1000 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency   161.06ms  213.22ms   1.98s    83.97%
+    Req/Sec     3.05k   814.48     8.48k    70.74%
+  1092994 requests in 1.50m, 120.40GB read
+  Socket errors: connect 0, read 148909, write 0, timeout 240
+Requests/sec:  12137.38
+Transfer/sec:      1.34GB
+

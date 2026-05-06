@@ -1,0 +1,290 @@
+<?xml version="1.0"?>
+<!--Phoronix Test Suite v10.8.4-->
+<PhoronixTestSuite>
+  <Generated>
+    <Title>redis_modified_3</Title>
+    <LastModified>2026-05-05 17:55:00</LastModified>
+    <TestClient>Phoronix Test Suite v10.8.4</TestClient>
+    <Description>redis_modified_3</Description>
+  </Generated>
+  <System>
+    <Identifier>redis_modified_3</Identifier>
+    <Hardware>Processor: 4 x Intel Core i5-10300H (4 Cores), Motherboard: QEMU Standard PC (Q35 + ICH9 2009) (1.16.3-debian-1.16.3-2 BIOS), Chipset: Intel 82G33/G31/P35/P31 + ICH9, Memory: 8GB, Disk: 58GB, Graphics: llvmpipe, Audio: QEMU Generic, Network: Red Hat Virtio device</Hardware>
+    <Software>OS: Ubuntu 22.04, Kernel: 6.8.0-110-generic (x86_64), Desktop: GNOME Shell 42.9, Display Server: X Server 1.21.1.4, OpenGL: 4.5 Mesa 23.2.1-1ubuntu3.1~22.04.2 (LLVM 15.0.7 256 bits), Vulkan: 1.3.255, Compiler: GCC 12.3.0, File-System: ext4, Screen Resolution: 1920x1080, System Layer: KVM</Software>
+    <User>saraj</User>
+    <TimeStamp>2026-05-05 16:25:52</TimeStamp>
+    <TestClientVersion>10.8.4</TestClientVersion>
+    <Notes></Notes>
+    <JSON>{"compiler-configuration":"--build=x86_64-linux-gnu --disable-vtable-verify --disable-werror --enable-cet --enable-checking=release --enable-clocale=gnu --enable-default-pie --enable-gnu-unique-object --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2 --enable-libphobos-checking=release --enable-libstdcxx-debug --enable-libstdcxx-time=yes --enable-multiarch --enable-multilib --enable-nls --enable-objc-gc=auto --enable-offload-defaulted --enable-offload-targets=nvptx-none=\/build\/gcc-12-YswQCa\/gcc-12-12.3.0\/debian\/tmp-nvptx\/usr,amdgcn-amdhsa=\/build\/gcc-12-YswQCa\/gcc-12-12.3.0\/debian\/tmp-gcn\/usr --enable-plugin --enable-shared --enable-threads=posix --host=x86_64-linux-gnu --program-prefix=x86_64-linux-gnu- --target=x86_64-linux-gnu --with-abi=m64 --with-arch-32=i686 --with-default-libstdcxx-abi=new --with-gcc-major-version-only --with-multilib-list=m32,m64,mx32 --with-target-system-zlib=auto --with-tune=generic --without-cuda-driver -v","cpu-microcode":"0x100","kernel-extra-details":"Transparent Huge Pages: madvise","security":"gather_data_sampling: Unknown: Dependent on hypervisor status + indirect_target_selection: Mitigation of Aligned branch\/return thunks + itlb_multihit: Not affected + l1tf: Not affected + mds: Not affected + meltdown: Not affected + mmio_stale_data: Mitigation of Clear buffers; SMT Host state unknown + reg_file_data_sampling: Not affected + retbleed: Mitigation of Enhanced IBRS + spec_rstack_overflow: Not affected + spec_store_bypass: Mitigation of SSB disabled via prctl + spectre_v1: Mitigation of usercopy\/swapgs barriers and __user pointer sanitization + spectre_v2: Mitigation of Enhanced \/ Automatic IBRS; IBPB: conditional; PBRSB-eIBRS: SW sequence; BHI: SW loop KVM: SW loop + srbds: Unknown: Dependent on hypervisor status + tsa: Not affected + tsx_async_abort: Not affected + vmscape: Not affected"}</JSON>
+  </System>
+  <Result>
+    <Identifier>pts/redis-1.5.1</Identifier>
+    <Title>Redis</Title>
+    <AppVersion>8.6</AppVersion>
+    <Arguments>-t get -c 50</Arguments>
+    <Description>Test: GET - Parallel Connections: 50</Description>
+    <Scale>Requests Per Second</Scale>
+    <Proportion>HIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>redis_modified_3</Identifier>
+        <Value>1005734.98</Value>
+        <RawString>1116071.5:998901.19:1024338.25:1014116.5:1024653.12:1013869.69:1014178.25:998861.31:1009000.25:875978.94:1019201.81:979393.62:984135.75:1014363.38:998961.12</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-shared -pedantic -std=gnu11 -O3 -flto=auto -ggdb -MMD"},"test-run-times":"46.97:52.10:50.90:51.46:50.92:51.41:51.40:52.15:51.71:59.24:51.17:53.17:52.89:51.37:52.18"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+  <Result>
+    <Identifier>pts/redis-1.5.1</Identifier>
+    <Title>Redis</Title>
+    <AppVersion>8.6</AppVersion>
+    <Arguments>-t set -c 50</Arguments>
+    <Description>Test: SET - Parallel Connections: 50</Description>
+    <Scale>Requests Per Second</Scale>
+    <Proportion>HIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>redis_modified_3</Identifier>
+        <Value>752216.59</Value>
+        <RawString>667940.19:705656.5:765298.31:771200.31:753681.69:745389.75:765274.88:762520.62:765333.44:762369.44:765380.25:745267.56:765356.88:771283.5:771295.5</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-shared -pedantic -std=gnu11 -O3 -flto=auto -ggdb -MMD"},"test-run-times":"76.95:73.04:67.50:66.90:68.48:69.21:67.49:67.65:67.48:67.69:67.46:69.18:67.49:66.98:66.89"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+  <Result>
+    <Identifier>pts/redis-1.5.1</Identifier>
+    <Title>Redis</Title>
+    <AppVersion>8.6</AppVersion>
+    <Arguments>-t get -c 500</Arguments>
+    <Description>Test: GET - Parallel Connections: 500</Description>
+    <Scale>Requests Per Second</Scale>
+    <Proportion>HIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>redis_modified_3</Identifier>
+        <Value>851393.96</Value>
+        <RawString>860837.06:839461.38:853883.44</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-shared -pedantic -std=gnu11 -O3 -flto=auto -ggdb -MMD"},"test-run-times":"60.61:62.03:61.13"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+  <Result>
+    <Identifier>pts/redis-1.5.1</Identifier>
+    <Title>Redis</Title>
+    <AppVersion>8.6</AppVersion>
+    <Arguments>-t lpop -c 50</Arguments>
+    <Description>Test: LPOP - Parallel Connections: 50</Description>
+    <Scale>Requests Per Second</Scale>
+    <Proportion>HIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>redis_modified_3</Identifier>
+        <Value>968222.61</Value>
+        <RawString>974393:955748.88:974525.94</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-shared -pedantic -std=gnu11 -O3 -flto=auto -ggdb -MMD"},"test-run-times":"53.37:54.38:53.39"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+  <Result>
+    <Identifier>pts/redis-1.5.1</Identifier>
+    <Title>Redis</Title>
+    <AppVersion>8.6</AppVersion>
+    <Arguments>-t sadd -c 50</Arguments>
+    <Description>Test: SADD - Parallel Connections: 50</Description>
+    <Scale>Requests Per Second</Scale>
+    <Proportion>HIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>redis_modified_3</Identifier>
+        <Value>902650.04</Value>
+        <RawString>912125.75:895944.94:899879.44</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-shared -pedantic -std=gnu11 -O3 -flto=auto -ggdb -MMD"},"test-run-times":"56.97:57.89:57.72"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+  <Result>
+    <Identifier>pts/redis-1.5.1</Identifier>
+    <Title>Redis</Title>
+    <AppVersion>8.6</AppVersion>
+    <Arguments>-t set -c 500</Arguments>
+    <Description>Test: SET - Parallel Connections: 500</Description>
+    <Scale>Requests Per Second</Scale>
+    <Proportion>HIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>redis_modified_3</Identifier>
+        <Value>734228.98</Value>
+        <RawString>739404.31:731507.5:731775.12</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-shared -pedantic -std=gnu11 -O3 -flto=auto -ggdb -MMD"},"test-run-times":"70.11:70.82:70.86"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+  <Result>
+    <Identifier>pts/redis-1.5.1</Identifier>
+    <Title>Redis</Title>
+    <AppVersion>8.6</AppVersion>
+    <Arguments>-t get -c 1000</Arguments>
+    <Description>Test: GET - Parallel Connections: 1000</Description>
+    <Scale>Requests Per Second</Scale>
+    <Proportion>HIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>redis_modified_3</Identifier>
+        <Value>777352.69</Value>
+        <RawString>772379.69:774761.31:784917.06</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-shared -pedantic -std=gnu11 -O3 -flto=auto -ggdb -MMD"},"test-run-times":"67.71:67.44:66.66"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+  <Result>
+    <Identifier>pts/redis-1.5.1</Identifier>
+    <Title>Redis</Title>
+    <AppVersion>8.6</AppVersion>
+    <Arguments>-t lpop -c 500</Arguments>
+    <Description>Test: LPOP - Parallel Connections: 500</Description>
+    <Scale>Requests Per Second</Scale>
+    <Proportion>HIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>redis_modified_3</Identifier>
+        <Value>990679.71</Value>
+        <RawString>1005287.81:995500.31:971251</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-shared -pedantic -std=gnu11 -O3 -flto=auto -ggdb -MMD"},"test-run-times":"52.21:52.70:53.99"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+  <Result>
+    <Identifier>pts/redis-1.5.1</Identifier>
+    <Title>Redis</Title>
+    <AppVersion>8.6</AppVersion>
+    <Arguments>-t lpush -c 50</Arguments>
+    <Description>Test: LPUSH - Parallel Connections: 50</Description>
+    <Scale></Scale>
+    <Proportion></Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>redis_modified_3</Identifier>
+        <Value></Value>
+        <RawString></RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-shared -pedantic -std=gnu11 -O3 -flto=auto -ggdb -MMD"},"test-run-times":"43.32:49.26:33.75","error":"The test run did not produce a result. The test run did not produce a result. The test run did not produce a result."}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+  <Result>
+    <Identifier>pts/redis-1.5.1</Identifier>
+    <Title>Redis</Title>
+    <AppVersion>8.6</AppVersion>
+    <Arguments>-t sadd -c 500</Arguments>
+    <Description>Test: SADD - Parallel Connections: 500</Description>
+    <Scale>Requests Per Second</Scale>
+    <Proportion>HIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>redis_modified_3</Identifier>
+        <Value>904602.76</Value>
+        <RawString>917128.25:843554.44:917448:925668.81:921709.94:913158.62:893958.62:912908.5:921353.25:916539.88:847457.62:916741.5:904371.75:908843.06:908199.19</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-shared -pedantic -std=gnu11 -O3 -flto=auto -ggdb -MMD"},"test-run-times":"57.08:61.71:57.02:56.46:56.73:57.26:58.41:57.20:56.83:57.10:61.52:57.02:57.85:57.50:57.53"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+  <Result>
+    <Identifier>pts/redis-1.5.1</Identifier>
+    <Title>Redis</Title>
+    <AppVersion>8.6</AppVersion>
+    <Arguments>-t set -c 1000</Arguments>
+    <Description>Test: SET - Parallel Connections: 1000</Description>
+    <Scale>Requests Per Second</Scale>
+    <Proportion>HIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>redis_modified_3</Identifier>
+        <Value>678454.92</Value>
+        <RawString>692540:680151.81:662672.94</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-shared -pedantic -std=gnu11 -O3 -flto=auto -ggdb -MMD"},"test-run-times":"75.18:76.46:78.32"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+  <Result>
+    <Identifier>pts/redis-1.5.1</Identifier>
+    <Title>Redis</Title>
+    <AppVersion>8.6</AppVersion>
+    <Arguments>-t lpop -c 1000</Arguments>
+    <Description>Test: LPOP - Parallel Connections: 1000</Description>
+    <Scale>Requests Per Second</Scale>
+    <Proportion>HIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>redis_modified_3</Identifier>
+        <Value>948354.67</Value>
+        <RawString>914695.5:950913.81:968447.94:959361.44</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-shared -pedantic -std=gnu11 -O3 -flto=auto -ggdb -MMD"},"test-run-times":"57.63:55.57:54.49:55.05"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+  <Result>
+    <Identifier>pts/redis-1.5.1</Identifier>
+    <Title>Redis</Title>
+    <AppVersion>8.6</AppVersion>
+    <Arguments>-t lpush -c 500</Arguments>
+    <Description>Test: LPUSH - Parallel Connections: 500</Description>
+    <Scale></Scale>
+    <Proportion></Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>redis_modified_3</Identifier>
+        <Value></Value>
+        <RawString></RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-shared -pedantic -std=gnu11 -O3 -flto=auto -ggdb -MMD"},"test-run-times":"56.08:57.43:50.29","error":"The test run did not produce a result. The test run did not produce a result. The test run did not produce a result."}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+  <Result>
+    <Identifier>pts/redis-1.5.1</Identifier>
+    <Title>Redis</Title>
+    <AppVersion>8.6</AppVersion>
+    <Arguments>-t sadd -c 1000</Arguments>
+    <Description>Test: SADD - Parallel Connections: 1000</Description>
+    <Scale>Requests Per Second</Scale>
+    <Proportion>HIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>redis_modified_3</Identifier>
+        <Value>854140.00</Value>
+        <RawString>871323.06:841609.19:849487.75</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-shared -pedantic -std=gnu11 -O3 -flto=auto -ggdb -MMD"},"test-run-times":"60.32:62.37:61.71"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+  <Result>
+    <Identifier>pts/redis-1.5.1</Identifier>
+    <Title>Redis</Title>
+    <AppVersion>8.6</AppVersion>
+    <Arguments>-t lpush -c 1000</Arguments>
+    <Description>Test: LPUSH - Parallel Connections: 1000</Description>
+    <Scale></Scale>
+    <Proportion></Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>redis_modified_3</Identifier>
+        <Value></Value>
+        <RawString></RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-shared -pedantic -std=gnu11 -O3 -flto=auto -ggdb -MMD"},"test-run-times":"36.69:62.56:129.59","error":"The test run did not produce a result. The test run did not produce a result. The test run did not produce a result."}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+</PhoronixTestSuite>

@@ -1,0 +1,52 @@
+#####
+nginxModifiedRSS - Run 1
+2026-05-06 16:02:05
+#####
+Running 2m test @ https://127.0.0.1:8089/test.html
+  4 threads and 200 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency    26.98ms   12.94ms 617.00ms   98.73%
+    Req/Sec     1.86k   219.86     4.71k    87.56%
+  662557 requests in 1.50m, 72.99GB read
+Requests/sec:   7354.30
+Transfer/sec:    829.64MB
+
+#####
+nginxModifiedRSS - Run 2
+2026-05-06 16:03:43
+#####
+Running 2m test @ https://127.0.0.1:8089/test.html
+  4 threads and 200 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency    27.96ms    8.35ms 508.04ms   96.86%
+    Req/Sec     1.77k   194.30     3.18k    81.20%
+  630972 requests in 1.50m, 69.51GB read
+Requests/sec:   7010.23
+Transfer/sec:    790.83MB
+
+#####
+nginxModifiedRSS - Run 3
+2026-05-06 16:05:20
+#####
+Running 2m test @ https://127.0.0.1:8089/test.html
+  4 threads and 200 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency    28.02ms    7.90ms 489.45ms   96.59%
+    Req/Sec     1.77k   216.51     4.11k    90.81%
+  630277 requests in 1.50m, 69.44GB read
+Requests/sec:   6996.31
+Transfer/sec:    789.26MB
+
+#####
+nginxModifiedRSS - Run 4
+2026-05-06 16:06:55
+#####
+Running 2m test @ https://127.0.0.1:8089/test.html
+  4 threads and 200 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency    27.86ms    8.65ms 496.53ms   97.05%
+    Req/Sec     1.78k   188.71     3.21k    83.33%
+  633567 requests in 1.50m, 69.80GB read
+Requests/sec:   7032.28
+Transfer/sec:    793.31MB
+
