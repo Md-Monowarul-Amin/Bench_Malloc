@@ -1,0 +1,204 @@
+Slot:	00:00.0
+Class:	Host bridge [0600]
+Vendor:	Intel Corporation [8086]
+Device:	82G33/G31/P35/P31 Express DRAM Controller [29c0]
+SVendor:	Red Hat, Inc. [1af4]
+SDevice:	QEMU Virtual Machine [1100]
+
+Slot:	00:01.0
+Class:	VGA compatible controller [0300]
+Vendor:	Red Hat, Inc. [1b36]
+Device:	QXL paravirtual graphic card [0100]
+SVendor:	Red Hat, Inc. [1af4]
+SDevice:	QEMU Virtual Machine [1100]
+Rev:	05
+Driver:	qxl
+Module:	qxl
+
+Slot:	00:02.0
+Class:	PCI bridge [0604]
+Vendor:	Red Hat, Inc. [1b36]
+Device:	QEMU PCIe Root port [000c]
+Driver:	pcieport
+
+Slot:	00:02.1
+Class:	PCI bridge [0604]
+Vendor:	Red Hat, Inc. [1b36]
+Device:	QEMU PCIe Root port [000c]
+Driver:	pcieport
+
+Slot:	00:02.2
+Class:	PCI bridge [0604]
+Vendor:	Red Hat, Inc. [1b36]
+Device:	QEMU PCIe Root port [000c]
+Driver:	pcieport
+
+Slot:	00:02.3
+Class:	PCI bridge [0604]
+Vendor:	Red Hat, Inc. [1b36]
+Device:	QEMU PCIe Root port [000c]
+Driver:	pcieport
+
+Slot:	00:02.4
+Class:	PCI bridge [0604]
+Vendor:	Red Hat, Inc. [1b36]
+Device:	QEMU PCIe Root port [000c]
+Driver:	pcieport
+
+Slot:	00:02.5
+Class:	PCI bridge [0604]
+Vendor:	Red Hat, Inc. [1b36]
+Device:	QEMU PCIe Root port [000c]
+Driver:	pcieport
+
+Slot:	00:02.6
+Class:	PCI bridge [0604]
+Vendor:	Red Hat, Inc. [1b36]
+Device:	QEMU PCIe Root port [000c]
+Driver:	pcieport
+
+Slot:	00:02.7
+Class:	PCI bridge [0604]
+Vendor:	Red Hat, Inc. [1b36]
+Device:	QEMU PCIe Root port [000c]
+Driver:	pcieport
+
+Slot:	00:03.0
+Class:	PCI bridge [0604]
+Vendor:	Red Hat, Inc. [1b36]
+Device:	QEMU PCIe Root port [000c]
+Driver:	pcieport
+
+Slot:	00:03.1
+Class:	PCI bridge [0604]
+Vendor:	Red Hat, Inc. [1b36]
+Device:	QEMU PCIe Root port [000c]
+Driver:	pcieport
+
+Slot:	00:03.2
+Class:	PCI bridge [0604]
+Vendor:	Red Hat, Inc. [1b36]
+Device:	QEMU PCIe Root port [000c]
+Driver:	pcieport
+
+Slot:	00:03.3
+Class:	PCI bridge [0604]
+Vendor:	Red Hat, Inc. [1b36]
+Device:	QEMU PCIe Root port [000c]
+Driver:	pcieport
+
+Slot:	00:03.4
+Class:	PCI bridge [0604]
+Vendor:	Red Hat, Inc. [1b36]
+Device:	QEMU PCIe Root port [000c]
+Driver:	pcieport
+
+Slot:	00:03.5
+Class:	PCI bridge [0604]
+Vendor:	Red Hat, Inc. [1b36]
+Device:	QEMU PCIe Root port [000c]
+Driver:	pcieport
+
+Slot:	00:1b.0
+Class:	Audio device [0403]
+Vendor:	Intel Corporation [8086]
+Device:	82801I (ICH9 Family) HD Audio Controller [293e]
+SVendor:	Red Hat, Inc. [1af4]
+SDevice:	QEMU Virtual Machine [1100]
+Rev:	03
+Driver:	snd_hda_intel
+Module:	snd_hda_intel
+
+Slot:	00:1f.0
+Class:	ISA bridge [0601]
+Vendor:	Intel Corporation [8086]
+Device:	82801IB (ICH9) LPC Interface Controller [2918]
+SVendor:	Red Hat, Inc. [1af4]
+SDevice:	QEMU Virtual Machine [1100]
+Rev:	02
+Driver:	lpc_ich
+Module:	lpc_ich
+
+Slot:	00:1f.2
+Class:	SATA controller [0106]
+Vendor:	Intel Corporation [8086]
+Device:	82801IR/IO/IH (ICH9R/DO/DH) 6 port SATA Controller [AHCI mode] [2922]
+SVendor:	Red Hat, Inc. [1af4]
+SDevice:	QEMU Virtual Machine [1100]
+Rev:	02
+ProgIf:	01
+Driver:	ahci
+Module:	ahci
+
+Slot:	00:1f.3
+Class:	SMBus [0c05]
+Vendor:	Intel Corporation [8086]
+Device:	82801I (ICH9 Family) SMBus Controller [2930]
+SVendor:	Red Hat, Inc. [1af4]
+SDevice:	QEMU Virtual Machine [1100]
+Rev:	02
+Driver:	i801_smbus
+Module:	i2c_i801
+
+Slot:	01:00.0
+Class:	Ethernet controller [0200]
+Vendor:	Red Hat, Inc. [1af4]
+Device:	Virtio network device [1041]
+SVendor:	Red Hat, Inc. [1af4]
+SDevice:	Virtio network device [1100]
+PhySlot:	0
+Rev:	01
+Driver:	virtio-pci
+
+Slot:	02:00.0
+Class:	USB controller [0c03]
+Vendor:	Red Hat, Inc. [1b36]
+Device:	QEMU XHCI Host Controller [000d]
+SVendor:	Red Hat, Inc. [1af4]
+SDevice:	QEMU XHCI Host Controller [1100]
+PhySlot:	0-2
+Rev:	01
+ProgIf:	30
+Driver:	xhci_hcd
+Module:	xhci_pci
+
+Slot:	03:00.0
+Class:	Communication controller [0780]
+Vendor:	Red Hat, Inc. [1af4]
+Device:	Virtio console [1043]
+SVendor:	Red Hat, Inc. [1af4]
+SDevice:	Virtio console [1100]
+PhySlot:	0-3
+Rev:	01
+Driver:	virtio-pci
+
+Slot:	04:00.0
+Class:	SCSI storage controller [0100]
+Vendor:	Red Hat, Inc. [1af4]
+Device:	Virtio block device [1042]
+SVendor:	Red Hat, Inc. [1af4]
+SDevice:	Virtio block device [1100]
+PhySlot:	0-4
+Rev:	01
+Driver:	virtio-pci
+
+Slot:	05:00.0
+Class:	Unclassified device [00ff]
+Vendor:	Red Hat, Inc. [1af4]
+Device:	Virtio memory balloon [1045]
+SVendor:	Red Hat, Inc. [1af4]
+SDevice:	Virtio memory balloon [1100]
+PhySlot:	0-5
+Rev:	01
+Driver:	virtio-pci
+
+Slot:	06:00.0
+Class:	Unclassified device [00ff]
+Vendor:	Red Hat, Inc. [1af4]
+Device:	Virtio RNG [1044]
+SVendor:	Red Hat, Inc. [1af4]
+SDevice:	Virtio RNG [1100]
+PhySlot:	0-6
+Rev:	01
+Driver:	virtio-pci
+

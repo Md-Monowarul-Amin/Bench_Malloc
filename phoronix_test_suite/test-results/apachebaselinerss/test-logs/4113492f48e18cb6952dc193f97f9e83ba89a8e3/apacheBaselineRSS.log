@@ -1,0 +1,42 @@
+#####
+apacheBaselineRSS - Run 1
+2026-05-08 08:43:55
+#####
+Running 2m test @ http://127.0.0.1:8088/test.html
+  4 threads and 200 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency    36.06ms   47.48ms 351.37ms   81.00%
+    Req/Sec     5.37k     0.95k    8.79k    69.31%
+  1922519 requests in 1.50m, 211.78GB read
+  Socket errors: connect 0, read 3866, write 0, timeout 0
+Requests/sec:  21355.37
+Transfer/sec:      2.35GB
+
+#####
+apacheBaselineRSS - Run 2
+2026-05-08 08:45:32
+#####
+Running 2m test @ http://127.0.0.1:8088/test.html
+  4 threads and 200 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency    36.78ms   47.85ms 304.52ms   80.38%
+    Req/Sec     5.58k     0.91k    9.23k    69.78%
+  1997396 requests in 1.50m, 220.03GB read
+  Socket errors: connect 0, read 5323, write 0, timeout 0
+Requests/sec:  22183.92
+Transfer/sec:      2.44GB
+
+#####
+apacheBaselineRSS - Run 3
+2026-05-08 08:47:06
+#####
+Running 2m test @ http://127.0.0.1:8088/test.html
+  4 threads and 200 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency    36.95ms   48.12ms 338.23ms   80.45%
+    Req/Sec     5.54k     0.92k    9.08k    69.94%
+  1983738 requests in 1.50m, 218.52GB read
+  Socket errors: connect 0, read 8040, write 0, timeout 0
+Requests/sec:  22035.10
+Transfer/sec:      2.43GB
+

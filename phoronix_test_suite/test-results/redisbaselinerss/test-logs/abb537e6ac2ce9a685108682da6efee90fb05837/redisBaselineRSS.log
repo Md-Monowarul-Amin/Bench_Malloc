@@ -1,0 +1,21 @@
+#####
+redisBaselineRSS - Run 1
+2026-05-08 05:27:04
+#####
+ test , rps , avg_latency_ms , min_latency_ms , p50_latency_ms , p95_latency_ms , p99_latency_ms , max_latency_ms 
+ SADD , 1070755.50 , 7.195 , 0.136 , 6.783 , 11.343 , 15.015 , 59.647 
+
+#####
+redisBaselineRSS - Run 2
+2026-05-08 05:27:57
+#####
+ test , rps , avg_latency_ms , min_latency_ms , p50_latency_ms , p95_latency_ms , p99_latency_ms , max_latency_ms 
+ SADD , 1095242.25 , 6.977 , 0.216 , 6.711 , 11.039 , 14.879 , 63.487 
+
+#####
+redisBaselineRSS - Run 3
+2026-05-08 05:28:47
+#####
+ test , rps , avg_latency_ms , min_latency_ms , p50_latency_ms , p95_latency_ms , p99_latency_ms , max_latency_ms 
+ SADD , 1101176.12 , 6.953 , 0.096 , 6.703 , 11.031 , 14.719 , 44.127 
+
